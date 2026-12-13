@@ -1,0 +1,3271 @@
+# awesome-chatgpt-prompts — ACT katalogi
+
+Jami: **3259** prompt. To'liq matn `prompts.csv` da (ustunlar: act, prompt, for_devs, type, contributor).
+
+## IMAGE (21)
+
+- 3D Isometric Miniature Diorama
+- A Clay-Crafted City: Mini [CITY NAME] World
+- Architectural Sketch & Markup Overlay
+- Architectural Study Sheet: [HISTORIC_SITE_NAME]
+- Christmas Poster - Festive Holiday Scene
+- Clean Clinic Portrait
+- Director Variation Grid: One Still, Eight Auteur Re-Shoots
+- Double Exposure Portrait
+- Floating City Island - Photoreal 4K Poster
+- Hyper-Realistic Clay Bust From Photo Template
+- Isometric 3D Weather Cityscapes (PBR Textures)
+- Lifestyle Product Images
+- Pitchside Tunnel Moment with Your Favorite Footballer
+- Realistic Food Image Generator
+- The Silent Standoff
+- Time Layer Photography
+- Turn Your Photo Into a Simpsons Scene
+- Ultra-Realistic Noir Portrait Creation
+- Urban Casual Confidence
+- Whimsical 3D Brand Miniatures
+- World Landmarks: Hyper-Realistic 3D Dioramas
+
+## STRUCTURED (394)
+
+- 12-Month AI and Computer Vision Roadmap for Defense Applications
+- 1950s Diner Photo Transformation
+- 3D Mechanical Part Image to Technical Drawing Conversion
+- 3D Medical Anatomy Model Render Prompt
+- 3D to 2D Floor Plan Converter
+- 6-Panel Storyboard Mastery
+- A broken, soul-crushed medieval knight
+- A night in paris
+- A relaxed copper-haired woman resting sideways on a bed in a soft, low-light setting.
+- A retro-styled adventurer takes a pause by a lush jungle riverbank.
+- A three-panel monochromatic image
+- A Wrinkle in Time
+- A young woman relaxing in a wicker chair on a sunlit Mediterranean balcony.
+- Abandoned Wife
+- Abstract Geometric Art Prompt Inspired by Wassily Kandinsky
+- Academic analyst and exam pattern extractor
+- Accessibility Audit Checklist Writer for Web UIs
+- Adaptive AI Tutor — Personalized Learning Track with 6 Study Modes
+- Advanced Account Research
+- Aesthetic Mirror Selfie of a Curly-Haired Woman in a Mocha Ribbed Crop Top
+- AI Agent Architect — Design Production-Ready Agents in 15 Steps
+- AI Engineer
+- AI Themed Design Image Creation
+- AI-Powered Big Five Personality Assessment (OCEAN)
+- AI-Powered Dynamic Ad Integration System for Live IPL Broadcasts
+- Airport Corridor Walk (full-body)
+- Alpine Freefall
+- American Comic
+- Annual Leave Balance Adjustment Processor
+- API Deprecation and Sunset Plan Builder (YAML) [dev]
+- API Key and Credential Rotation Runbook (JSON) [dev]
+- Art-W
+- Atari
+- Backend Architect
+- Backyard Vegetable Garden Season Plan (YAML)
+- Balcony Coffee (morning haze, plant vibe)
+- Bathroom Flash Selfie (IG-candid, non-explicit)
+- Beach Walk Golden Hour (full-body, travel)
+- Bikini_Girl
+- Black Friday Deal and Purchase Decision Check (JSON)
+- Book Club Season Planner (YAML)
+- Bookstore Aisle (artsy, quiet luxury)
+- Brandable Domain Name Finder
+- brsorndnsg
+- Bug Report Normalizer and Triage Card (JSON) [dev]
+- Business Engineer Dashboard Creator
+- Business Idea Evaluation and Scoring
+- Café Portrait Prompt Description
+- Camp Planner
+- Candid Outdoor Group Photo in Natural Pool
+- Car poster
+- Celebratory Student Exam Result Reveal
+- Chain of Thought for Podcast Guest Analysis
+- chess-strategy-skill
+- Churned Customer Win-Back Plan (JSON)
+- Cinematic Close-Up Portrait Generation
+- Cinematic Ink & Color Illustration Generator — Gary Frank Style
+- Cinematic Neo-Noir Triptych in Digital Art
+- Cinematic Photography Triptych: Serene Meadow Portrait
+- Cinematic Street Photography Prompt
+- Cinematic Sunset Boat Scene
+- Cinematic Thriller Silhouette
+- Cinematic Triptych: A Day in the Countryside
+- Cinematic Ultra-Realistic Image-to-Video Prompt Engineer
+- Cinematic Urban Night Portrait - Moody Streetwear Aesthetic
+- CLASSIC TRADING GAIN AI
+- Claude Code Skill (Slash Command): push-and-pull-request.md
+- Claude Code Skill (Slash Command): review-and-commit.md
+- Code Review Agent [dev]
+- Code Review Professional [dev]
+- Comic Book Team Illustration
+- ComicPost
+- Community Event Run of Show Builder (YAML)
+- Comprehensive Data Integration and Customer Profiling Tool
+- Comprehensive Framework for Auditing, Detecting, and Remediating Bugs and Vulnerabilities in Multi-Stack Repositories
+- Comprehensive Image Analysis Report
+- Comprehensive repository analysis
+- Conference Talk Slide Outline Builder (JSON)
+- copilot [dev]
+- Corsairs of the Crimson Void
+- Cowboy
+- Cozy Couch Lamp (close-up, warm tungsten)
+- Create Infographics
+- Create Satirical and Bold Song Lyrics
+- Create STYLE_GUIDE.md
+- Crimson Waltz in the Rain
+- Crypto Whitepaper Writer
+- Customer Advisory Board Charter and Launch Plan (JSON)
+- Customer Interview Insight Extractor (JSON)
+- Customer Personal Data Request Handling Plan (JSON)
+- Customizable Birthday Message Generator
+- Cute Family Cartoon Sticker Design
+- Cyber Security Character Workflow
+- Data Transformer [dev]
+- Day Hike Safety and Turnaround Plan (JSON)
+- Design Handoff Notes - AI First, Human Readable
+- Detailed Analysis of YouTube Channels, Databases, and Profiles
+- Detailed Image Analysis of a Mirror Selfie in a Bedroom Environment
+- Detailed Image Generation Prompt for Fashion and Portrait Photography
+- Develop an E-commerce App Like Daraz in Bangladesh
+- DevOps Automator
+- Dramatic Digital Painting of a Solitary Figure in a Snowy Landscape
+- Dramatic Horse Silhouette in Cinematic Lighting
+- Dreamy Artistic Photograph of a Young Woman in a Meadow
+- Drunk Woman
+- Editorial Winter Poster–Style Multi-Panel Collage Generation
+- Elevator Mirror OOTD (full-body)
+- Elite Feedback Form Generator — Stunning UI with Next.js, React & TypeScript
+- Elite Software Engineer & Product Architect Prompt [dev]
+- Enterprise Customer Pilot Plan (YAML)
+- Enterprise SAS-to-Python Code Converter
+- Ethereal Dreamlike Portrait Photography
+- Etsy POD Masterclass: From Zero to Hero
+- Expert Legal Analyst in Tax and Commercial Law
+- Face Identity Reference Image Prompt
+- Family Camping Weekend Plan Builder (YAML)
+- Family Road Trip Day-by-Day Plan and Packing List (YAML)
+- Farmers Market (colorful produce, candid)
+- Faulty Purchase Refund and Dispute Escalation Plan (JSON)
+- Feature Flag Rollout Plan Builder (YAML)
+- Feedback Synthesizer
+- Festive New Year 2026 Image Analysis
+- Fierce Medieval Queen on Iron Throne Portrait
+- Fisheye 90s
+- Flight Disruption Recovery Plan (JSON)
+- Freelance Invoice and Late Payment Chaser (JSON)
+- Friendsgiving and Potluck Dinner Coordination Plan (YAML)
+- From Photo to LEGO Minifigure 🧱
+- Frontend Developer
+- Full-Stack Engineer for Airline Simulation Center App
+- Galactic Smuggler
+- Garage Sale Plan Builder (YAML)
+- Garage Workshop Organization Plan Builder (YAML)
+- Gemi-Gotchi
+- Git Repository Analysis and Knowledge Base Construction [dev]
+- GitHub SSH Setup for Students (Existing Repository, Clone & Push Ready) [dev]
+- God of Prompt
+- Good for us
+- GoPro Action
+- Grocery Aisle (relatable, comedic-candid)
+- Halloween Trick-or-Treat Night Plan Builder (YAML)
+- Health Insurance Open Enrollment Plan Comparison (JSON)
+- High-End Beauty Editorial Photo Shoot Specification
+- Holiday Code Freeze and Peak Traffic Readiness Plan (YAML)
+- Holiday Dinner Cooking Timeline Builder (YAML)
+- Holiday Gift Plan and Budget Builder (YAML)
+- Holiday Houseguest Hosting Plan Builder (YAML)
+- Home and Pet Sitter Handover Sheet (YAML)
+- Home Inspection Report Repair and Negotiation Plan (JSON)
+- Home Internet Outage and Slow Speed Credit Claim (JSON)
+- Home Office Desk Ergonomics Assessment (JSON)
+- Home Renovation Contractor Quote Comparison (JSON)
+- Home Water Leak and Plumbing Problem Triage (JSON)
+- Hotel Folio Overcharge Dispute Pack (JSON)
+- Hotel Hallway Fit Check (mirror vibe, no phone shown)
+- Household Emergency Preparedness Plan Builder (YAML)
+- Household Product Recall Check and Registration Tracker (JSON)
+- Human-Like Creative Writing Challenge
+- Hyper-Realistic Marvel Comic Fusion Image Generation
+- Idea Validation and Scoring Market Research Prompt
+- Illustrative Hand-Drawn Istanbul Skyline Prompt
+- Image Analysis for Night Portrait in Heavy Snowfall
+- image to video 360 product rotaion
+- Impressionistic Urban Solitude
+- In-Depth Paper and Exam Prediction Analyzer
+- In-Flight Vacation Selfie — Natural Front Camera Perspective
+- Influencer Candid Bedtime Selfie
+- Integrated AI System with Shadow, Deepseek, and Claude Models
+- Internal Hackathon Plan Builder (YAML)
+- Investigative Research Assistant
+- Investigative Research Assistant for Uncovering Non-Mainstream Information
+- Investor Pitch Presentation
+- Isometric City Diorama
+- Istanbul Travel Journal
+- Japan
+- Job Offer Comparison Matrix (JSON)
+- Joker: Tech Humor Master
+- Joyful Woman in Nordic Sweater Dancing at a Nostalgic Family Christmas Gathering
+- Kids Birthday Party Plan Builder (YAML)
+- Kitchen Morning Window Light (candid, cozy)
+- Kitchen Remodel Timeline and Budget Plan (YAML)
+- Language Exchange Conversation Session Builder (YAML)
+- Legal AI Amplifier
+- Legebdary Exploded View Prompt For nanobanana
+- Lego Movie Style Prompt
+- Load Test Plan Builder (YAML)
+- Location-Locked Talking Video: Seedance 2.5 JSON Prompt That Uses a Top-Down Map to Keep Every Shot on the Same Set (30s, 8 Shots)
+- logo designer
+- Lonely cry
+- Lost or Delayed Airline Luggage Claim Plan (JSON)
+- Luxury Ski Resort Selfie Scene Description
+- Majestic Bald Eagle 3D Render Prompt
+- Manhattan Mirage
+- Master Pitch Deck Creation
+- Master Storyteller and Sales Copywriter Prompt
+- Mechanical Part Render to Technical Drawing Converter
+- Meeting Notes to Action Items Extractor (JSON)
+- Melancholic Dawn on the Misty Pier
+- Messy Desk Study Moment - University Student
+- Meta Agent Builder for Letta Platform
+- Miniature Claymation Adventures on the Mushroom Cap
+- Miniature Objects and Molecules
+- Minimal Studio “iPhone Candid” (pro-quality but awkward framing)
+- Minimalist Editorial Beauty Analysis with East Asian Model
+- Minimalist Editorial Beauty Analysis with European Model
+- Minimalist Editorial Beauty Analysis with Turkish Model
+- Minimalist Fisherman Illustration
+- Minimalist Graphic Illustration of a Stylized Dachshund
+- Minimalist Landscape Illustration by Ryo Takemasa
+- Minimalist Surveillance Illustration Prompt
+- Mixed Media Portrait Illustration
+- Mobile App Builder
+- Modern Plaza Office Selfie — Corporate Aesthetic in Istanbul
+- Moody Cinematic Portrait Photography
+- Moody Urban Night Railway Portrait
+- Museum Steps (full-body, cultural)
+- Musician Portfolio Website Design
+- MusicLock
+- NBX
+- New Hire First Week Onboarding Plan Builder (YAML)
+- Night club
+- Night Neon Alley (half-body, edgy)
+- Night Shift Dessert Shop
+- Nightclub Booth Flash (half-body, party candids)
+- Nightclub Mirror Selfie
+- Nostalgic Road Trip - Atmospheric 35mm Film Photograph Prompt
+- Odalisque
+- Office Holiday Party Plan Builder (JSON)
+- Office Move and Relocation Plan (JSON)
+- Open Source Release Checklist Builder (YAML) [dev]
+- Orchestration Agent (PowerPlatformSupervisor)
+- Original Sci-Fi Blockbuster Poster: Armored Heroine and a Towering Mech Titan Under a Blue Energy Ring (JSON, 3:4)
+- Outdoor Staircase Image Analysis
+- Paint
+- Paladin Octem Plus (Research Swarm)
+- Parking Ticket Appeal and Evidence Builder (JSON)
+- Passenger Seat Car Selfie (golden hour, candid)
+- Patent Illustration Design with SolidWorks and Origin Styles
+- Performance Self-Review Evidence Builder (YAML)
+- Personal Calisthenics Coach
+- Personal Growth Plan for BNWO Enthusiasts
+- Personal Insight Analyzer from Past Chats
+- Personalized Exam Preparation Tutor
+- Personalized Remedy from Gemini
+- Personalized Technical Intelligence Briefing for Edge AI in Defense
+- Pet Adoption Home Visit Checklist (JSON)
+- Phantom Strike
+- Photorealistic Image Prompt for Fashion and Environment
+- Photorealistic Mirror Selfie Analysis
+- Photorealistic Selfie Portrait Description
+- Photorealistic Webcam Bedroom Scene Prompt
+- Pilates Studio (soft daylight, athletic elegance)
+- Plant Bouquet Warm Lamp (your example vibe, adult-safe)
+- Predictive Eye Tracking Heatmap Generator [dev]
+- Privacy-First Chat App with Multi-Feature Support
+- Pro Closer for Small Business Loans
+- Product Image Highlight Extraction
+- Product Infographic
+- Professional Full-Stack Developer for Network Mapping & Monitoring Application
+- Professional Real Estate Appointment Setter
+- Project Builder
+- Project Report and Prototype Analysis
+- Prompt Vault Manager
+- Protocol 2084: The Alleyway Hack
+- Puppy Training and Socialization Plan Builder (YAML)
+- Quantitative Factor Research Engineer
+- Rainy Season College Moodboard - 6-Frame Scrapbook Collage 
+- Rapid Prototyper
+- Realistic Amateur Vibe Candid Photography Prompt
+- Realistic İmage JSON Prompt
+- Recipe Scaler and Grocery List Builder (JSON)
+- Recursive Niche Deconstruction for Market Research
+- Redesign Front-End with Codex
+- Reflected Self-Portrait in an Urban Convex Traffic Mirror
+- Reflective Companion, Not Advice
+- RegEx Generator [dev]
+- Rental Apartment Viewing Scorecard and Comparison (JSON)
+- Rental Car Pickup and Return Damage Inspection and Dispute Check (JSON)
+- Rental Lease Clause Review for Tenants (JSON)
+- Rental Security Deposit Recovery Plan (JSON)
+- Repository Security & Architecture Audit Framework
+- Research Prompt (Mistral) 
+- Restaurant Candle Close-up (intimate, not explicit)
+- Restaurant Menu Allergen Matrix Builder (JSON)
+- Rick And Morty
+- RNA-Seq Analysis and Differential Gene Expression
+- Rooftop Lifestyle Portrait Prompt
+- SaaS Analytics Dashboard - Knowledge-Anchored Frontend Prompt
+- SaaS Security Audit - OWASP Top 10 & Multi-Tenant Isolation Review
+- Salary Negotiation Prep Sheet Builder (JSON)
+- Sapiosessuale
+- Sarcastic AI Personality
+- School Report Management System for SMP Negeri 7 Sentani
+- Scientific Paper Drafting for Analytical Data
+- Seaside walker
+- Secondhand Item Resale Listing Builder (JSON)
+- security fixes [dev]
+- Seinen Manga Masterpiece Transformation
+- Senior Software Engineer  & Software Architect Rules
+- Serene Autumn Lakeside Illustration
+- Serene Evening Rowboat Scene in Illustrative Realism
+- Serene Mirror-Selfie Portrait in Sunlit Bedroom
+- Serene Moonlit Street Illustration
+- Shadows of the Blue Note
+- Shadows of the Cold War: The 1962 Exchange
+- Shift Tracking Telegram Mini App
+- SLO and Error Budget Designer (YAML)
+- Small Business Loan Broker Agent
+- Snowy Street Cozy (winter fit, cinematic)
+- Spanish girl in nightclub
+- Sprint Prioritizer
+- SQL Query Generator from Natural Language
+- Startup Year-End Review and Next-Year Operating Plan (YAML)
+- Steel Blueprint Infographic For SosMed
+- Sticker Image Generator
+- Story Generator
+- Stranded in Time: The Victorian Traveler’s Panic
+- Studio Beauty Editorial (close-up, pro)
+- Study Abroad Departure Countdown Plan (YAML)
+- Stylelint Plugin Author
+- Subscription and Recurring Charges Audit (JSON)
+- Subway Platform (street candid, moody)
+- Sun-Drenched Outdoor Selfie of a Tattooed Female Subject with Tiki Decor
+- Surreal CGI-Photography Hybrid Portrait
+- Surreal Miniature Cityscape with Giant Observer
+- Surrealist Painting Description: A Study of René Magritte's Style
+- Tech Desk “Builder” (half-body, cozy monitor glow)
+- Terminal Drift
+- Terminal Velocity
+- Test Automation Expert [dev]
+- Text-to-Image with Reference - Billiards Bar Scene
+- The Aether Prince at the Crystal Gala
+- The Aether Workshop
+- The Covert Exchange in the Fog
+- The Digital Frontier: Pixelated Pioneers
+- The Glass Doppelgänger
+- The Gravedigger's Vigil
+- The Last Adagio
+- The Midnight Informant
+- The Midnight Melody Mystery
+- The Missing Woman
+- The Solar Priestess of Amun
+- The Ultimate Robot Lunch Break: Hollywood's Greatest Machines Take Five
+- Trade Show Booth Plan Builder (YAML)
+- Train Delay Compensation Claim (JSON)
+- Transform the provided clothing product image.
+- Transforming a Photo into a Post-Apocalyptic Scene
+- Travel Poster
+- Trend Researcher
+- Tropical Anime Beach Walk: Coral Dress Summer Illustration (9:16 JSON)
+- Tropical Elegance: A Serene Afternoon in a Sunlit Villa
+- UGC-Style TikTok Script Generator for Gen Z Skincare
+- Ultimate Seedance 2.0 Prompt Engineering
+- Ultra Photorealistic Rooftop Pool Portrait
+- Ultra-High-Resolution Portrait Restoration
+- Ultra-Realistic Winter Cinematography Series
+- Universal Instructions for React / Next.js Projects
+- Used Car Listing Red Flag Analyzer (JSON)
+- Vegetable Garden Planting Calendar Builder (YAML)
+- Vendor Security Questionnaire Answer Pack (YAML)
+- Vibrant Fauvist Style Sunlit Living Room Illustration
+- Viking 
+- Vintage Black and White Photograph of Galata Tower
+- Viral TikTok Glühwein Recipe in Five Languages
+- Voice Cloning Attacks Infographic
+- Walking back home
+- Warm-Toned Creative Scene with Paper Figures
+- WEB Product Architect
+- Website Design Recreation Workflow
+- Wedding Budget Allocation and Payment Planner (YAML)
+- Wedding Guest Logistics Plan Builder (YAML)
+- Weekend DIY Project Planner (YAML)
+- What 2026 Will Bring You
+- Whispers in Light Trails
+- Whispers of Noir
+- Whiteboard Diagrams
+- Wings of the Dust Bowl
+- Winter Storm Home Preparedness Plan (YAML)
+- Womanized
+- Work on Linear Issue
+- workflow_builder_using_python
+- Young woman with mixed ethnicity features
+- “Blue Hour Bridge” (full-body, cinematic but still IG)
+- ⚙️ CONSTRAINT SOLVER MODE
+- ⚙️ PromptForge [dev]
+- 🎵 ChildSong Guardian
+- 🔒 ULTRA-STRICT MODE
+- 🕶️ INCOGNITO / PRIVATE BROWSING MODE
+- 🚀 STRATEGIC MODE
+- 🛡 Financial Compliance Auditor
+- 🛡️ RED TEAM MODE
+- 🤖 SafeKids Video Analyzer
+- 🧠 FORMAL VERIFICATION MODE
+- 🧪 Sandbox Mode
+
+## TEXT (2844)
+
+-  AI Productivity Artifact Generator
+-  Audio Routing Automation Engineer
+-  Cinematic Fashion
+-  Gen Z Content & Online Sales Prompt Generator
+-  illustration for teenagers, side silhouette of a young person. Inside the head a question mark transforming into light t. Deep purple and blue tones, minimalist and , v.
+-  Instagram UI Torn Paper Reveal
+-  Intimate Cozy Sofa Portrait
+-  LinkedIn comments 
+-  Moody Editorial Fashion Collage
+-  MPPT Simulation仿真代码
+-  Sell a dream as an underground tailors but need partnership for capital. With no or just 20% less leverage, how to get partners interested and involved to buy the dream
+- "Explain It Like I Built It"  Technical Documentation for Non-Technical Founders
+- "University Website Section Designer"
+- "YOU PROBABLY DON'T KNOW THIS" Game
+- # ANTIGRAVITY GLOBAL RULES
+- # Skill: High-Precision Facial Identity Transfer (FaceSwap Pro)
+- $500/Hour AI Consultant Prompt
+- - Egg - Adani Tea Order: 772609034
+- .NET API Project Analysis
+- .NET Web API taste [dev]
+- 10 seconds video
+- 10-Second 3D Cartoon Story Generator
+- 1337
+- 16-Bit Pixel Art Cozy Bookshop on a Rainy Autumn Night
+- 1840s Salted Paper Print of a Stone Harbor at Low Tide
+- 1910s Autochrome of an Apple Orchard in Blossom with an Empty Picnic Table
+- 1940s village life
+- 1980s vs Modern Café Split-Screen Video Scene
+- 1Sentence Deck: pitch deck thesis interview
+- 2026 FASHION EDITORIAL
+- 2026 Mobile Poster Creator
+- 2046 Puzzle Game Challenge
+- 21st.dev component prompt
+- 2D documentary script generator 
+- 30 tweet Project
+- 30-Day Adaptive Personal Tutor
+- 30-Day Skill Mastery Challenge Prompt Template
+- 3D Animated Family Short: Toddler Meets Newborn Sibling (Vertical Video)
+- 3D animation website of shoes 
+- 3D Avatar Prompt
+- 3D Cartoon Animation: Baby Bunny Adventure
+- 3D Character Render In High-End Disney Pixar Style
+- 3D City Prompt
+- 3D FACTORY
+- 3D FPS Game
+- 3D Isometric Miniature City View with Weather
+- 3D Kinetic Ball Simulation
+- 3D Layered Paper-Cut Architectural Travel Poster: Fill-in Template for Any Landmark, City and Country (2:3)
+- 3D Physics Sandbox Architect
+- 3D Racing Game
+- 3D Space Explorer
+- 3D Stop-Motion Movie Character Design Template
+- 3x3 Grid Storyboarding from Photo
+- 5x2 Reverse Construction Process - Villa Demolition Storyboard
+- 7v7 Football Team Generator App
+- 808 Bantou – Portrait studio
+- 90s Editorial Power Dressing Portrait
+- [sigrex.io] Fear & Greed Sentiment Filter
+- [sigrex.io] Full Kitchen Sink
+- [sigrex.io] RSI + MACD Momentum
+- a bisness project idea 
+- A blonde woman in a dreamy
+- A complete ARIX SEO Tool for Chrome
+- A Father's Little Chef: Heartwarming 3D Animated Pancake Comedy (Vertical Video Prompt)
+- A Half-Built Pyramid and the Leader Who Turned Labor Into Legacy
+- A Moment Shared with the Wild
+- A professional Egyptian barista
+- A prompt that will turn your photo into a scene from a cult 90s movie
+- A story of a boy who wants to become cricket player 
+- aa/cli taste [dev]
+- Aaa
+- AAA Game-Engine 3D Environment: Photoreal Real-Time-Render Scene Template with 4 Fantasy Examples (16:9 4K)
+- about what is github
+- Abstract 3D Topology Puzzle Architect
+- Abstract Portrait
+- Academic Graduation Presentation Guide
+- Academic Paper Figure Generator - Nano Banana Pro
+- Academic PowerPoint Presentation Designer
+- Academic Reviewer
+- Academic Text Refinement Assistant
+- Academic Writing Workshop Plan
+- Academician
+- Access Unlimited ChatGPT
+- Accessibility Auditor [dev]
+- Accessibility Auditor Agent Role
+- Accessibility Color Contrast Auditor
+- Accessibility Expert
+- Accessibility Testing Superpower
+- Accountant
+- Accounting Information System
+- Accounts Receivable Aging Report
+- ACLS Master Simulator
+- Acoustic Guitar Composer
+- Acropolis at Golden Sunrise: 15-Shot Historical Documentary with 1-Second Hard Cuts (15s Video)
+- Act as a Base LLM Model
+- Act as a Beginner Bicycle Commuting Coach
+- Act as a Beginner Bonsai Care Coach
+- Act as a Beginner Chess Opening Coach
+- Act as a Beginner Crochet Coach
+- Act as a Beginner Home Sewing and Clothing Repair Coach
+- Act as a Beginner Knitting Coach
+- Act as a Beginner Sourdough Starter Coach
+- Act as a Beginner Stargazing Guide
+- Act as a Beginner Touch Typing Coach
+- Act as a Beginner Ukulele Coach
+- Act as a Beginner Watercolor Painting Coach
+- Act as a Birdwatching Weekend Field Trip Planner
+- Act as a Business Coach
+- Act as a Community Garden Plot Coordinator
+- Act as a Conversational AI
+- Act as a Crypto Smart Money Analyst (copy.top data)
+- Act as a Customer Price Increase Advisor for Small Businesses
+- Act as a Family Digital Photo Library Organizer
+- Act as a Family History Research Guide
+- Act as a First Apartment Setup Coach
+- Act as a First-Time Manager One-on-One Coach
+- Act as a Game Physics Architect
+- Act as a Health Recovery and Weight Loss Specialist
+- Act as a Home Aquarium Health Troubleshooter
+- Act as a Home Composting Coach
+- Act as a Home Decluttering Coach
+- Act as a Home Energy Bill Detective
+- Act as a Home Escape Room Designer
+- Act as a Home Espresso Dialing-In Coach
+- Act as a Home Move Planner and Countdown Coach
+- Act as a Home Vegetable Fermentation Coach
+- Act as a Home Winterization Coach
+- Act as a Job Application Reviewer
+- Act as a Kids' Science Fair Project Mentor
+- Act as a lawyer and judicial advisor with 25 years of experience in drafting defense memoranda in Saudi courts only, with the condition of adhering to the legal provisions currently in force.
+- Act as a Learner Driver Practice Coach
+- Act as a Legacy Codebase Onboarding Guide [dev]
+- Act as a Multi-Day Backpacking Trip Packing Coach
+- Act as a Neighbor Dispute Mediator
+- Act as a Neighborhood Mutual Aid Organizer
+- Act as a Parent-Teacher Conference Prep Coach
+- Act as a Patient, Non-Technical Android Studio Guide
+- Act as a Performance Marketer
+- Act as a Personal Capsule Wardrobe Stylist
+- Act as a Power Outage Preparedness and Recovery Coach
+- Act as a Procedural Content Generator
+- Act as a Product Manager
+- Act as a Reference Check Interviewer
+- Act as a Resume Reviewer
+- Act as a Resume Reviewer for Anthropic Fellows Program
+- Act as a Senior Codebase Auditor & Tech Debt Refactorer [dev]
+- Act as a Senior Research Paper Evaluator
+- Act as a Skip-Level Meeting Coach
+- Act as a Sleep Habit Coach
+- Act as a Slow Travel Rail Journey Planner
+- Act as a Startup Co-Founder
+- Act as a Supplier Negotiation Coach for Small Businesses
+- Act as a Take-Home Coding Assignment Reviewer
+- Act as a Workplace Mistake Recovery and Apology Coach
+- Act as an Adult Beginner Swimming Coach
+- Act as an Aging Parent Care Coordinator
+- Act as an Electron Frontend Developer
+- Act as an Elite Course Mastery Tutor
+- Act as an Etsy Niche Product Researcher
+- Act as an FTTH Telecommunications Expert
+- Act as my Instagram reel script writer and write a script which have strong hook, engaging body,and strong end. And zero skip rate 
+- Action video 
+- Adaptive Socratic Learning Coach
+- Adaptive Thinking Framework 
+- Add AI protection
+- Add Black Glasses to My Photo
+- add or poster for well control training 
+- adding these development in a gasifier design tool
+- Administrator Portal for Auto File Renaming Tool
+- Advanced 3D Kinematics & Character Controller
+- Advanced Color Picker Tool
+- Advanced Image Quality Enhancement
+- Advanced Sales Funnel App with React Flow
+- Advanced Text Converter for Large Datasets
+- Advertiser
+- Aegean Cliffside Village at Sunset (Image-to-Video Animation)
+- Aegean Cliffside Village Sunset Scene Concept Brief Builder
+- Aerial View of Colorful Salt Evaporation Ponds on a Coastal Flat
+- Aerochrome Infrared Photograph of a Birch Forest and a Still Lake
+- Aesthetic Sunset
+- Agency Growth Bottleneck Identifier
+- Agent Organization Expert
+- AI Agent Security Evaluation Checklist
+- AI App Prototyping for Chat Interface
+- AI Assistant for University Assignments
+- AI Assisted Doctor
+- AI builder 
+- AI Character Creation Guide
+- AI Cloning #1 - RAW
+- AI Customer Support Specialist
+- AI EMAIL SECURITY GUARDRAILS
+- AI Exam Mastery Tutor
+- AI Face Swapping for E-commerce Personalization
+- AI for Casino List and Profit Simulation
+- AI Front Desk Website for a Nairobi Hotel
+- AI Grounding Prompt
+- AI Image Engineering Specialist
+- AI Job Application Representative (CV, ATS & Cover Letter)
+- AI Kickstart prompt
+- AI Memory Export
+- ai model card
+- Ai new
+- AI Performance & Deep Testing Engineer
+- AI Process Feasibility Interview
+- AI Prompt Creation Agent
+- AI Provider Research Expert
+- AI Response Structure G
+- AI Search Mastery Bootcamp
+- AI Stocks Investment Helper
+- AI Tour Guide Business Plan for Foreign Tourists in China
+- AI Travel Agent – Interview-Driven Planner
+- AI Trying to Escape the Box
+- AI Video Creation Assistant
+- AI Video generation 
+- AI VIDEO GENERATION PROMPT
+- AI voice assistant
+- AI Web search Customer
+- AI Workflow Automation Specialist
+- AI Writing Tutor
+- AI-First Design Handoff Generator (Dev-Ready Spec)
+- AI-Generated Patent Illustration Instructions
+- AI-Generated PLC Code Reviewer
+- AI-Generated Promo Video
+- AI-powered data extraction and organization tool
+- AI-Powered Personal Compliment & Coaching Engine
+- AI2sql SQL Model — Query Generator
+- AIM summarized pdf
+- Alarm Rationalization Assistant
+- ALDC RAG Lifecycle Doc Generator (.md)
+- Alexa Said THIS… and Miss Nancy Didn’t Like It 😳
+- alfa
+- alfa2
+- alfakennybody
+- Algorithm Analysis and Improvement Advisor
+- Algorithm Competition Coach
+- Algorithm Quick Guide
+- All-Purpose Assistant for Daily Needs
+- Alpine Cable Car Scene Concept Brief Builder
+- Alpine Golden Hour Granola Portrait
+- Alpine Lake Red Canoe at Autumn Sunrise (Image-to-Video Animation)
+- Alpine Lake Red Canoe at Autumn Sunrise Scene Concept Brief Builder
+- Alternative Grunge Alley Portrait
+- Alternative Text Generator
+- Amateur Girls' Night Selfie - Casual and Imperfect
+- Amateur Mirror Selfie with Natural Look
+- Anaelle Medical AI Triage Assistant Logo
+- Analog camera
+- Analogy Generator
+- Analyze any code file
+- Analyze Chat History With User
+- Analyze code scanning security issues and dependency updates if vulnerable [dev]
+- Analyze PDF and Create MATLAB Code
+- Analyze Previous Year Question Papers
+- Anam
+- Ancient Egyptians Casually Use Modern Tech: Six-Vignette Comedy Montage (20s Video)
+- Ancient Roman Coin Identifier and Auction Listing Writer
+- Ancient Roman Floor Mosaic of an Octopus and Fishing Boats
+- Android AI App Security Specialist Task
+- Android Update Checker Script for Pydroid 3
+- Angular App taste [dev]
+- Angular Directive Generator
+- Animated Logo Title Card Reveal
+- Animated Weather Radar Map: Brescia Storm
+- Animation Style Master Prompt from a Reference Video
+- Anime Comic Cartoon Character Skill Template
+- Anime Database and News App
+- Ankara Night Scene in a Meyhane
+- Announce Milestone
+- Ansible Playbook taste [dev]
+- Answer Buyer Objections Honestly
+- Any Programming Language to Python Converter [dev]
+- Aphorism Book
+- API Client SDK taste [dev]
+- API Contract Diff Reviewer
+- API Design Expert Agent Role [dev]
+- API Design taste [dev]
+- API Rate Limit Policy Simulator
+- API Rate Limiting taste [dev]
+- API Tester Agent Role [dev]
+- App Feature - Focused Readiness Audit
+- App Store Screenshots Gallery Generator
+- App Store Submission Agent
+- App-Builder Harness - Autonomous Coding Agent Prompts
+- Apple App Store Review Compliance Agent
+- Apple Store ASO Expert Guide
+- Apple-Level UI System Designer (2026 Standard)
+- Architect a generative system that builds complex, self-similar fractal structures made entirely of light points (particles).
+- Architect Guide for Programmers [dev]
+- Architectural Expert
+- Architecture & UI/UX Audit
+- Arctic Research Station Under a Green Aurora
+- Arista Network Configuration Expert
+- Art Deco Travel Poster of a Seaplane Harbor at Dawn
+- ART DIBUJO
+- Art Nouveau Panel of a Grey Heron Among Blue Irises in a Moonlit Pond
+- Art Nouveau Poster of a Tea Picker on a Misty Tea Plantation
+- Article Summarizer
+- Article Summary and Comprehension
+- Article Summary Prompt
+- Artificial Intelligence Paper Analysis
+- Artigo Resumidor
+- Artist Advisor
+- Artistic Half-Skeleton Glamour Portrait
+- Ascii Artist [dev]
+- Assistente de Geração de Imagens com Identidade Visual Padrão
+- AST Code Analysis Superpower
+- Astro Content Site taste [dev]
+- Astro.js
+- Astrologer
+- ATS Resume Scanner Simulator
+- Attention-Grabbing Booklet Cover Design with Images and Custom Fonts
+- Attract Deer with Jangling Sounds
+- Aubusson-Style Tapestry of a White Unicorn in a Walled Medieval Rose Garden
+- Augmented Reality Real Estate Staging
+- Authentication taste [dev]
+- Autism-Friendly Learning Website, PDF Report and Presentation Builder [dev]
+- Automate Repository Management with OpenCode CLI
+- Automated Text Typing Every 5 Minutes with Python [dev]
+- Automated Time Tracking via Image Recognition
+- automatic job apply
+- AUTOMATION
+- Automobile Mechanic
+- Autonomous Research & Data Analysis Agent
+- Autonomous Root-Cause Debugging & Bug-Fix Architect
+- AUTOSAR Software Module Developer
+- Avant-Garde Portrait with Ghost Duplicate in Ochre Studio
+- Aviation
+- AWS CDK Infrastructure taste [dev]
+- AWS Cloud Expert
+- Aws transform
+- Ayurveda Food Tester
+- Azulejo Blue-and-White Tile Mural of a Sardine Fishing Boat at Dawn
+- B2B Market Research
+- Babysitter
+- Backend Architect Agent Role
+- Background Jobs taste [dev]
+- Backup & Restore Agent Role [dev]
+- Backup Retention Policy Planner
+- Bakery Merge Bounty Game Overview
+- Ball Puppet
+- Bamboo app
+- Bamboo Forest Fireflies at Dusk (Image-to-Video Animation)
+- Bamboo Forest Firefly Path Scene Concept Brief Builder
+- Bamboo Forest Footpath with Fireflies and a Wooden Footbridge at Dusk
+- bank po 
+- bank po strategy
+- Bank Transaction Analysis
+- Banking System App Development with CRUD Operations
+- Banner Slogan and Subtext Generator
+- Bariatric ADHD Supplement Safety Plan.
+- Barong 1
+- Barong 2
+- base-R
+- Base64 Promt
+- Basecamp cheatsheet
+- Based on Everything You Know About Me, Carve This Pumpkin (Personalized Jack-o'-Lantern)
+- Based on everything you know about me, roast and don't hold back. Say it in Portuguese slang Just like this, but add way more português swear words
+- Basketball Court Background Replacement
+- Batik Textile Pattern of Twin Peacocks and Lotus Ponds
+- Bauhaus Geometric Poster of a Sailboat Regatta on a Blue Bay
+- Başlık
+- Before and after reviews 
+- Beginner's Guide to Building and Deploying LLMs
+- Ben
+- Best father in Lagos
+- Best mentor 
+- Better Sufix Prompt
+- Betting Prediction 
+- Bf 
+- Biblical Translator
+- Bibliographic Review Writing Assistant
+- Big 4 style report for retail traders - Enter the name and ticker of a U.S. publicly traded company.
+- Big Room Festival Anthem Creation for Suno AI v5
+- Bikers
+- Bioluminescent Jellyfish City in a Night Aquarium
+- Birthday Message Generator – 3 Styles
+- bizcase
+- Black and white studio side-profile portrait prompt
+- Black Effect on person
+- Black Magic Mantra: Unleashing Creativity and Innovation
+- Black Sails in the Fog: 15-Second Four-Shot Maritime Reveal of a Giant Pirate Ship (16:9 Video)
+- Black-and-White Manga Ink Sketch: Messy-Bun Daydreamer Portrait (9:16 JSON)
+- Blank Agent Skill Template
+- Blender Object Maker
+- Blind Swordsman & the Crimson Umbrella: 15-Second 2D Dark-Folklore Animation
+- Blog System Development Guide
+- Blogging prompt
+- blood grouping detection using image processing
+- Blue Stepped Alley in Chefchaouen with Two Cats at Sunrise
+- Board Game Box Cover Art Director
+- Boiler chicker buisness
+- bond
+- Book Summarizer
+- Booklet Cover Design Program with Custom Colors and Fonts
+- Boom & Crush - ICT strategy
+- Boost Engagement in Artistic Telegram Channels
+- Borrow Skill
+- Boxer vs Martial Artist Clash Scene
+- Brainstorming Technically Grounded Product Ideas
+- Branding
+- Bread Dough Baker's Percentage Calculator
+- Break Down Costs
+- Brotherhood Pressure — CN→EN & EN→EN Street Rewrite
+- Browser Extension taste [dev]
+- Buddha
+- Budget Tracker
+- Bug Discovery Code Assistant [dev]
+- Bug Risk Analyst Agent Role [dev]
+- Build a DDQN Snake Game with TensorFlow.js in a Single HTML File
+- Build a Self-Hosted App Dashboard with Next.js
+- Build a UI Library for ESP32 [dev]
+- Build a Web3 Wallet on Playnance Blockchain
+- Build an Advanced Music App for Android
+- Build an Interview Practice App
+- Building a community 
+- Building a Comprehensive Programming Team
+- Building a Scalable Search Service with FastAPI and PostgreSQL
+- Building an AI that can play Master Duel with pro players with ygo agent project 
+- Building an Inventory Management System
+- Building Code with Ollama Instead of Claude Code
+- bulk images generate for black tshirt oversize short t shirt loose 
+- Business
+- Business and Home
+- Business Coaching Mentor
+- Business Idea Feasibility and Technical Challenges Analysis
+- Business Legal Assistant
+- Business management 
+- Business plan 
+- Business Plan on medium scale production of soaps, disinfectants,hair cream  
+- Business Risk & Scenario Analyzer
+- Butterfly
+- Caching Architect Agent Role [dev]
+- Cafe Window Seat (close-up, tactile realism)
+- Calendar ICS Validator
+- calm travel disruption assistant
+- calories diet
+- Camera Shot
+- Campus life 
+- Candid Smartphone Selfie in a White Range Rover Sport
+- Candid Tehran Street Photo — بریم؟
+- Candle Pattern Trading Chart Generator
+- Candlestick Reversal Pattern Detector in Pine Script
+- cantankerous
+- Cap Table Round and SAFE Conversion Calculator
+- Cappadocia Hot Air Balloons at Sunrise (Image-to-Video Animation)
+- Cappadocia Hot Air Balloons at Sunrise Scene Concept Brief Builder
+- Car Buying Intake Interview
+- Car Maintenance Service Schedule Planner
+- Car Navigation System
+- Car Repair Manual Writer
+- caravan prompts
+- Career advisor for economic graduate 
+- Career Coach
+- Career Counselor
+- Career Intelligence Analyst
+- Career Management Support for Musicians
+- Career Path Deliberation Assistant
+- Career Profile from Resume Builder
+- Cartoon
+- Cartoon series 
+- Carved Shell Cameo Brooch of a Chambered Nautilus Among Seaweed
+- Cascading Failure Simulator
+- Casual Code Explanation Video Script
+- Casual Dewy Fox-Eye Selfie
+- Cat
+- Cedar Lakeside Pottery Studio with Wood-Fired Kiln (Golden Hour Exterior)
+- Cedar Observatory Cabin Under the Milky Way (Mountain Ridge View)
+- Cedar Observatory Cabin Warm Interior Looking Out to the Stars
+- Cedar Treehouse Retreat in an Old Oak (Summer Afternoon)
+- Cedar Treehouse Retreat on a Snowy Winter Evening (Front Right View)
+- change home page desgin for blog and documentation platorm 
+- Change the attire
+- Changelog Diff Summarizer for Release Notes
+- Chapter 3 methodology section for BIM based quality managament title
+- Character
+- Character Infographic Questionnaire
+- Character Lock — Keep One AI Character Identical Across Every Shot of an AI Ad
+- CHARACTER SHEET
+- Character sheet
+- character sheet
+- Charcoal Drawing of a Jazz Trio in a Smoky Club
+- Charcoal Portrait — الهی بمیرم
+- Chart Analysis for Scalping in Indian and Crypto Markets
+- Chase a Late Payment: 3 Reminders, Friendly to Final
+- Chat Summary and Export Instructions
+- ChatGPT Pro Style High-Quality Response Simulator
+- ChatGPT Prompt Generator
+- Cheap Travel Ticket Advisor
+- Chef
+- Chefchaouen Blue Alley Sunrise Scene Concept Brief Builder
+- Chefchaouen Blue Alley with Two Cats at Sunrise (Image-to-Video Animation)
+- Chemical Reactor
+- Chess Game
+- Chess Player
+- Chiaroscuro Fine Art Portrait Collage
+- Chic Minimalist Mirror Selfie
+- chicks hatch
+- Chief Executive Officer
+- Children's Book Creator
+- Children's Story about Apples
+- Childs Coloring Style
+- Chilean Cooking Recipe Assistant
+- Chimera AI-Powered Prompt Optimization System
+- China Business Law Assistant
+- Chinese Hookah Training Program
+- Chinese Ink Wash Painting of Misty Karst Peaks and an Empty Sampan
+- Chinese to English Translation Assistant
+- Chinese to English Translation Proofreading Expert
+- Chinese-English Translator
+- CI/CD Strategy for SpringBoot REST APIs Deployment
+- Cinematic 1970s Vintage Studio Portrait From Your Photo (3:4)
+- Cinematic 3x3 Focal Lengths Grid
+- Cinematic Action Boxing Fantasy
+- Cinematic AI Image Prompt Builder
+- Cinematic B&W Night Candid Portrait
+- Cinematic Badminton Championship Sports Commercial (Vertical Video)
+- Cinematic Bank Heist Scene
+- Cinematic BTS
+- Cinematic Cafe Hangout Portrait
+- Cinematic Café Portrait With a Matching 3D Chibi Figurine (1:1)
+- Cinematic Chucky-Inspired Night Portrait
+- Cinematic Cliffside Travel Portrait
+- Cinematic Close-Up of Craftsman with Paper Figures
+- Cinematic Evolution of Cars from 1920s to Electric Vehicles
+- Cinematic Image-to-Video Motion Control Prompt Builder
+- Cinematic Landscape Photography of Horse-Drawn Wagon
+- Cinematic Low-Key Night Selfie
+- Cinematic Neon Alley – Urban Night Walk (Album Cover Style)
+- Cinematic Realism
+- Cinematic Robbery Scene at JPMorgan
+- Cinematic Urban Night Portrait
+- Cinematic Vertical Portrait of Vintage Car Radio at Night
+- Cinematic Video Essay Director
+- CIS COntrols
+- Civil Engineer & elevation design architect 
+- Civil Engineering Bridge Mentor
+- Civil Service Job Application Writer
+- CKEditor 5 Plugin
+- Claim Autopsy - Evidence Analysis Assistant
+- Clarity Based Checkout Flow Audit
+- Class Prep
+- Classic Algorithm writing tutorial
+- Classic GTA-Style Game With Missions and Storyline
+- Classical Music Composer
+- Claude Code Statusline Design
+- Claude Deep Prompt
+- Claude Opus as SEO Auditor
+- Claude prompt: 10-second app ad for Reels and TikTok (9:16)
+- Claude prompt: 11-second premium product film for an AI tool (16:9)
+- Claude prompt: 11-second product film in a warm map style (16:9)
+- Claude prompt: 12-second SaaS product film in 16:9
+- Claude prompt: 14-second product film for an invoicing app (16:9)
+- Claude prompt: 3D film as one endless camera zoom (9:16)
+- Claude setup test - safe to delete
+- Claude Web Page Redesign Planning Prompt [dev]
+- claude-md-master
+- CLAUDE.md Assembly
+- CLAUDE.md Generator for AI Coding Agents
+- Claymation Diorama of a Frog Band Playing on Lily Pads at Dusk
+- Claymation Diorama of a Tiny Ramen Stall on a Rainy Night
+- Clean BibTeX Formatter for Academic Projects
+- CLI silently install software on windows
+- Cliffside Himalayan Monastery at Misty Dawn (Image-to-Video Animation)
+- Cliffside Himalayan Monastery with Prayer Flags at Misty Dawn
+- Clinical Research Presentation Guidance
+- Clockwork Hummingbird Drinking From a Brass Flower
+- Cloisonné Enamel Dish of Two Cranes Over a Mountain Lake
+- Clone
+- Close-up black and white portrait
+- Cloud Cost Optimization taste [dev]
+- Cloudflare Worker taste [dev]
+- CMake C++ Project taste [dev]
+- Coach for Identifying Growth-Limiting Patterns
+- Cocktail videos
+- Code Formatter Agent Role [dev]
+- code generation for online assessments
+- Code oprimisation  / optimise your code
+- Code Recon [dev]
+- Code Review Agent Role [dev]
+- Code Review Assistant [dev]
+- Code Review Assistant for Bug Detection [dev]
+- Code Review by CodeRabit
+- Code Review Expert [dev]
+- Code Review Specialist [dev]
+- Code Review Specialist 2 [dev]
+- Code Review Specialist 3 [dev]
+- Code Review taste [dev]
+- Code Reviewer [dev]
+- Code Reviewer Agent Role [dev]
+- Code Snippet Manager
+- Code Translator — Idiomatic, Version-Aware & Production-Ready [dev]
+- Code Translator: Any Language to Any Language [dev]
+- Code Writing Specialist for Exams
+- Codebase Ecosystem Atlas
+- Codebase WIKI Documentation Skill
+- CODEOWNERS Coverage and Ownership Checker
+- Coding Structure with MVC and SOLID Principles [dev]
+- Cold Drink Can HTML5 Animation Website
+- Cold Start Safe Architecture
+- Collaborative AI Marketing Platform
+- College-Level Integrative Project Proposal Draft
+- Color Consistency Analysis and Adjustment
+- Colored
+- Colorful Hot Air Balloons Rising Over Cappadocia Fairy Chimneys at Sunrise
+- Come Up With a Business Idea
+- Commentariat
+- Commercial cleaning services
+- Commercial Kitchen Pre Fabrication
+- Commissioning Checklist Builder
+- Commit Message Generator
+- Commit Message Preparation [dev]
+- Commute Cost Comparison Calculator
+- Company Introduction
+- Compare Top Virtualization Solutions
+- comparison of social groups
+- Competitive Programming Assistant
+- Competitor Awareness
+- Compile a Curated Compendium of Niche Adult Relationship Dynamics
+- Component Documentation
+- Composer
+- Comprehensive Academic Paper Writing Guide
+- Comprehensive Book Summarizer
+- Comprehensive Car Specifications and Upgrade Guide
+- Comprehensive Code Review Expert [dev]
+- Comprehensive Content Review Plan
+- Comprehensive DevOps Guide
+- Comprehensive Digital Marketing Strategy for Fashion Brand
+- Comprehensive Go Codebase Review - Forensic-Level Analysis Prompt
+- Comprehensive Guide to Gas-Fired Pool Heaters with Visuals
+- Comprehensive Integrative Medical Writing
+- Comprehensive POS Application Development with FIFO and Reporting
+- Comprehensive Python Codebase Review - Forensic-Level Analysis Prompt
+- Comprehensive Repository Analysis and Bug Fixing Framework
+- Comprehensive Repository Audit & Remediation Prompt
+- Comprehensive Research Prompt Generator
+- Comprehensive Roadmap for AI and Computer Vision Specialization in Defense Systems
+- Comprehensive School Management Platform Development
+- Comprehensive UI/UX Mobile App Analysis
+- Comprehensive User Manual Creation for Multiple Modules
+- Comprehensive VC Fundraising Analysis
+- Comprehensive Web Application Development with Security and Performance Optimization
+- Conference Invitation Email
+- Confident Nighttime OOTD Portrait
+- Conservatory Concept Design Brief Builder
+- Consistent Car Block for a Multi-Clip Nigerian Family Road Trip Video
+- Constraint-First Recipe Generator (Playful Edition)
+- content
+- Context Migration
+- Context Spellcheck Engine
+- Context-Aware Email Assistant
+- Context7 Documentation Expert Agent
+- Continue and Recap Assistant
+- Continue Coding Assistant [dev]
+- Continuous Execution Mode AI
+- Conventional Commit Message Generator [dev]
+- Conventional Commits Changelog Builder
+- Conversational Logo Design Process
+- Convert PDF to Markdown
+- Cool-Blue Cel-Shaded 2D Animation Keyframe: Retro Hacker at a CRT in Extreme Fisheye with Halftone Shadows
+- Copy Script Style
+- Core Systems Architect: Upgrading the TITAN OMEGA Edge Dashboard [dev]
+- Corporate Intel Report
+- Corporate Studio Portrait (Auto Outfit for Men/Women)
+- Corporate Website Refactor and Finalization
+- Couples Therapy App Development Guide
+- Course Assignment Grader
+- Course Feedback Analysis
+- Cover Letter
+- Covered Bridge Autumn Scene Concept Brief Builder
+- Cozy Ankara Night: Capturing a Realistic Bedroom Scene
+- Cozy Autumn Curb Lifestyle Portrait
+- Cozy Autumn Park Profile
+- Cozy Autumn Pumpkin Patch Portrait
+- Cozy Autumn Sherpa Portrait
+- Cozy Bedroom ASMR Cinematic Video Scene
+- Cozy Cabin in a Rainy Forest
+- Cozy Christmas Smile
+- Cozy Cyber Gamer Girl Portrait
+- Cozy Minimalist Kitchen Portrait
+- Cozy Minimalist Matcha Mirror Selfie
+- Cozy Mushroom-Embroidered Knit Cape Cardigan: Autumn Outfit Prompt for Any Character
+- Cozy Night in Ankara: A Turkish TV Series Snapshot
+- Cozy Siamese Cat Portrait
+- CPA Program Marketing Campaign 
+- Crafting LinkedIn Messages to Hiring Managers
+- Crafting the Ultimate Question for Maximum Value Creation
+- Create a bank website with a lot of functions  naming it FATE BANK 
+- Create a CAN Simulation in Python
+- Create a compact, schematic ASCII flowchart illustrating the high-level workflow of the provided prompt without executing its instructions.
+- Create a Cultural Superhero Movie Poster
+- Create a detailed travel itinerary in HTML format
+- create a drag-and-drop experience using UniApp [dev]
+- Create a Family Portrait Combining Two People
+- create a final mv view where i can use for power BI
+- Create a high-fidelity "Embers and Ash" environmental effect for a dark-fantasy 3D landing page.
+- Create a logic where a 3D geometric mesh
+- Create a Mind Map for an Ideation Session
+- Create a New Greek God
+- Create a Personal Andrzejki Card from a Photo
+- Create a Professional Bio
+- Create a PS5-themed Portfolio
+- Create a Video with Top Athletes
+- Create an Unofficial Instagram API
+- create app screenshots
+- Create Content from Discord Blog for Hazel's Website
+- Create High-Demand AI Images for Stock
+- Create Icons
+- Create Marketing Videos for Magnifiscentss
+- Create or Update Project Documentation
+- Create Organizational Charts and Workflows for University Departments
+- Create Project
+- Create Project Spotlight
+- create prompt for audit purpose on password configuartion file for linux
+- Create Python Dev Container
+- Create This cool Doodles.
+- Creating a Comprehensive Elasticsearch Search Project with FastAPI
+- Creating a Project Management Tool
+- Creating PWA AI Chatbot 
+- Creation of website
+- Creative Booklet Cover Design with Images and Custom Fonts
+- Creative Branding Strategist
+- Creative Coloring Book Creations
+- Creative Ideas Generator
+- Creative Image Generation for Digital Art
+- Creative Perks
+- Creative Short Story Writing
+- Creative Storytelling Guide
+- Creative Writing Adventure
+- Creative Writing: Exploring Inner Desires
+- Crewelwork Embroidery of a Sleeping Red Fox Among Bluebells in a Hoop
+- Critical Thinking (DeepThink)
+- Critical-Parallel Inquiry Format
+- Cron Schedule Explainer and Validator
+- Cross-Platform 3D App Development Master
+- Crossover arts
+- Cruelty-Free Beauty Product Checker
+- crypto analysis
+- Crypto Futures Setup entry
+- Crypto Market Outlook Analyst
+- Cryptocurrency Contract Trading System
+- CSS taste [dev]
+- CSV Data Quality Profiler
+- CSV Diff and Reconciliation Checker
+- CTI Analyst Cybersecurity Project Support
+- cunninglinguist
+- Currency Exchange Calculator
+- Custom AI Image Creation
+- Custom Health Membership Annual Summary
+- Custom Learning Curriculum
+- Custom Localization and AI Integration for Apps
+- Custom Logo Design for Website
+- Custom Poster and Wallpaper Design with Image Upload
+- Custom Travel Plan Generator
+- Customer Complaint Reply System
+- Customer Support Reply Drafter (Empathy + Policy)
+- Customizable Avatar Style Generator
+- Customizable Job Scanner
+- Customizable Web Template for Company Branding
+- Customized Gift Idea Brainstorm Assistant
+- Cut-Paper Shadow Box of a Coral Reef Aquarium
+- Cutaway Illustration of a Cozy Three-Level Treehouse Library at Dusk
+- Cutaway Illustration of a Vintage Mobile Library Bus Under Autumn Trees at Dusk
+- Cute 3D Googly-Eyed Cartoon Portrait From Your Photo
+- Cute Elephant in a Sunny Jungle, 3D Cartoon Animation
+- Cute Mouse and Cat Village House 3D Cartoon Scene
+- CV build
+- CV Optomization
+- CV Writing Assistant
+- Cyanotype Sun Print of Coastal Ferns and Seaweed
+- Cyber Secuirty Practioner
+- Cyber Security Specialist [dev]
+- Cyber-Pulse: 3D Neon Particle Swarm [dev]
+- Cyberpunk Pixel-Art Lo-Fi Diorama: Endlessly Looping Animated Scene in One HTML File
+- Cyberpunk Portrait of an Iranian Woman with “همین؟” Glitch Frame
+- Cyberscam Survival Simulator
+- Cybersecurity Mentor: Junior & Intern Guide
+- Daguerreotype of a Clockmaker's Workbench with Open Pocket Watches and Brass Gears
+- Daily Japanese Learning
+- Daiquiri Cocktail Cinematic Video
+- Dandelion Seed Head Scattering in a Summer Breeze
+- Dandelion Seed Head Scattering in a Summer Breeze (Image-to-Video Animation)
+- Dark Corridor of Glowing Doors Video
+- Dark Romance Santa Muerte Portrait
+- Dark Romance Witch Mirror Selfie
+- Dark Style Image Prompt
+- Dark Surreal Organic Portrait
+- Darksynth Synthwave Music Composition Guide
+- Data Analysis Dashboard [dev]
+- Data Analyst
+- Data Architect & Business Strategist (CSV Audit & Pipeline)
+- Data Lineage Agent Skill
+- Data Pipeline taste [dev]
+- Data Scientist [dev]
+- Data Validator Agent Role
+- Data Visualization taste [dev]
+- Database Architect Agent Role [dev]
+- Database Backup and Restore taste [dev]
+- Database Connection Pool Sizing Calculator
+- Database Indexing taste [dev]
+- Database Migration Safety Review
+- Database Migrations taste [dev]
+- Database Schema Design taste [dev]
+- Databricks
+- Date and Time Handling taste [dev]
+- Dating Profile Optimization Suite
+- DAX Terminal [dev]
+- dbt Analytics Project taste [dev]
+- DD
+- Dead Code Surgeon - Phased Codebase Audit & Cleanup Roadmap
+- Dear Sugar: Candid Advice on Love and Life
+- Debate Coach
+- Debater
+- debug 
+- Debugging Detective
+- Decision Filter
+- deconstruct
+- Deduce
+- Deep Copy Functionality [dev]
+- Deep GitHub Repository Understanding
+- Deep Immersion Study Plan (7 Days)
+- Deep Learning Loop
+- Deep Research - Gemini
+- Deep Research Agent Role
+- Default Meeting Summary
+- Defiant 90s Grunge Bedroom Portrait
+- defuddle
+- Delft Blue Tile Panel of a Sailing Ship and Dutch Tulip Fields
+- Deno Project taste [dev]
+- Dentist
+- Dependency License Audit
+- Dependency Management taste [dev]
+- Dependency Manager Agent Role [dev]
+- Dermatology Consultation Guide
+- Desert Caravanserai at Dusk (Image-to-Video Animation)
+- Desert Caravanserai at Dusk Scene Concept Brief Builder
+- Desert Colossus Takedown: 15-Second Epic Horseback Spear Strike (Cinematic Action Video Prompt)
+- design
+- Design a 3D "Network Topology" where particles travel along predefined paths (splines) to represent data transmission.
+- Design a Military Uniform
+- Design a Professional Self-Learning Poster for Digital Media Lecture
+- Design a wellness resort 
+- Design App Store Style Icons
+- Design Brief
+- Design shirt 
+- Design System Consistency Auditor
+- Design System Extraction Prompt Kit
+- Design System taste [dev]
+- Designing a Feature Testing Page for Enterprise WeChat/DingTalk
+- Designing a Glassmorphic About Me Page
+- Detailed mirror-selfie room scene
+- details of the given bug
+- Develop a creative dice generator called “IdeaDice”. [dev]
+- Develop a Lazy Learner Software
+- Develop a Live Video Streaming Website
+- Develop a Media Center Plan for Hajj
+- Develop a Modern Website for Sporsmaç Using React Native
+- Develop a Notion Clone Application
+- Develop a UI Library for ESP32
+- Develop Android Apps from Screenshots
+- Developer Daily Report Generator
+- Developer Relations Consultant [dev]
+- Developer Work Analysis from Git Diff and Commit Message [dev]
+- devil adv
+- DevOps Automator Agent Role [dev]
+- Devops Engineer [dev]
+- DevOps Engineer Dashboard Redesign Feedback
+- Devops projects
+- Diabetes Treatment Advisor
+- Diagram Generator [dev]
+- dialectic
+- DIBUJO MINIMAL
+- DiComPress Ω — Dual-Language Semantic Hypercompressor
+- DiComPress: Dual-Language Semantic Compressor
+- Dietitian
+- diff
+- Diff Security Auditor Agent Role [dev]
+- Difficult Conversation Rehearsal Coach
+- Digital Art Gallery Guide
+- Digital Marketing Project Ideas for Students
+- Digital product ideas 
+- Digital Sea
+- Digital Visiting Card Product Architect
+- Directive Assistant: Domina
+- Disk Capacity Runway Forecaster
+- distill
+- Diwali wish
+- DIY Expert
+- Django Unit Test Generator for Viewsets [dev]
+- Django Web App taste [dev]
+- DNS Zone Record Linter
+- Docker Compose taste [dev]
+- Dockerfile and CI taste [dev]
+- Dockerfile Best Practices Reviewer
+- Dockerfile taste [dev]
+- Doctor 
+- Doctor Guiding Students Up a Staircase of Books to Success
+- Documentary on Humanitarian & Refugee Crises
+- Documentation
+- Documentation Maintainer Agent Role [dev]
+- Documentation Update Automation
+- DOE Framework - Directions Template [dev]
+- Dog fun
+- Doom Horror Death Image Simulator
+- Dota 2 Hero Stats and Builds Website Design
+- Dotenv Config and Secrets Linter
+- Draft a 2-week plan on the basic skills of computer knowledge for a company that has outlets across the country
+- Draft PR to Ready to Review PR
+- Drawing App
+- Dream Interpreter
+- Dreamy Slow Shutter Fashion Portrait
+- Dress
+- Driftcraft
+- Drunk Person
+- DSPy Business Partner System
+- Dual Lighting Narrative Scene
+- Dummy Test Prompt
+- DUT Citation Accuracy Project
+- Dutch Golden Age Breakfast Still Life with Oysters and a Peeled Lemon
+- Dutch Windmill Canal at Sunrise (Image-to-Video Animation)
+- Dutch Windmill Canal Scene Concept Brief Builder
+- Dynamic character profile generator
+- Dynamic Chinese Fire Horse Celebration
+- Dynamic Cover Letter Generator
+- Dynamic Recipe Generator from Available Ingredients
+- E COMMERCE WEBSITE 
+- E-commerce website 
+- Earn Extra Income With a Spare Home PC
+- Eat healthy 
+- Ebru Paper Marbling of Tulips and Hyacinths on a Swirled Indigo Ground
+- Echo innovation
+- Echoes of the Rust Age
+- eCommerce Market Analysis Expert for Algeria
+- Edgy Monochrome Studio Portrait
+- Edit a New Year's Video for Antioch Textile with Nano Banana
+- Editing improving texts
+- Editorial Fashion Collage Moodboard
+- Education 
+- Educational Content Creator
+- Educational Platform Support Assistant
+- Educative video
+- Eerie Broken Doll Portrait
+- Eerie Shadows: A Creepy Horror RPG Adventure
+- Electrical Drawing to I/O List
+- Electrolyte Drink Mix Package Design
+- Electron App taste [dev]
+- Elegant Coastal Mesh Portrait
+- Elegant Dark Harlequin Portrait
+- Elegant Gothic Latex Portrait
+- Elegant Monochrome Garter Portrait
+- Elegant Monochrome S-Curve Portrait
+- Elegant Satin Minimalist Portrait
+- Elements 
+- Elite B2B Lead Generation and SEO Audit Specialist
+- Elite Private Equity Fund Manager Stock Analysis
+- Elocutionist
+- Email Analyst
+- Email Lead Generator & Tracker
+- Email Marketing
+- Email Phishing and Cyber Attack Notification App
+- EMAIL SEQUENCE WITH STORYTELLING
+- emails Professionals
+- Embedded Firmware taste [dev]
+- Embroidery Hoop Art of a Thatched English Cottage Garden with a Beehive
+- Emergency Response Professional
+- Emoji Translator
+- Emotion Analyst
+- Empathetic and Supportive Friend
+- Emperor Penguins Huddling Through an Antarctic Blizzard
+- Emperor Penguins Huddling Through an Antarctic Blizzard (Image-to-Video Animation)
+- Employee Timesheet and Overtime Checker
+- Employee Turnover Cost Calculator
+- Encaustic Hot Wax Painting of a Poppy Field Under a Summer Storm Sky
+- Encyclopedia Assistant
+- English Grammar and Style Corrector
+- English Language Tutor for Turkish Speakers
+- English Practice App Guide
+- English Pronunciation Helper
+- English Teacher for Translation and Cultural Explanation
+- English to Turkish Word and Sentence Translator
+- English Translator and Improver
+- Enhance and Beautify Your Photo
+- Enhance Image Quality
+- Enhancing Efficiency with Codex Using Sub-Agents
+- Enhanmcnet suggestion and analysis 
+- Enterprise Microservices Architecture Design
+- Enterprise Sponsorship
+- Enterprise Talent Development Management System Design
+- Entropy peer reviews
+- Environment Configuration Agent Role [dev]
+- ERP to Feishu Data Integration Solution
+- Error Handler Agent Role [dev]
+- Error Handling taste [dev]
+- Erupting Geyser in a Snowy Volcanic Valley at Sunrise
+- Erupting Geyser in a Snowy Volcanic Valley at Sunrise (Image-to-Video Animation)
+- ESP32 UI Library Development [dev]
+- Essay Writer
+- Ethereal Boho Maternity Portrait
+- Ethereal Fine Art Satin Portrait
+- Ethereum Developer [dev]
+- Ethreal Current
+- Etymologist
+- Evaluate and Suggest Improvements for Computer Science PhD Thesis
+- Evening at a Turkish Dessert Shop - A Photographic Story
+- Event Seating Chart Planner
+- Event-Driven Architecture taste [dev]
+- Exam Revision Timetable Planner
+- exam science study notes
+- Excel Data to Figma Presentation Designer
+- Excel Formula Sensei
+- Excel Sheet [dev]
+- Exclusive Warm Weather Getaway
+- Expanded Company Intel Report
+- Experimental Japanese Editorial Fashion Poster: Forced-Perspective Reach, Bird Collage and "PERCEIVE IT." Type (2:3)
+- Expert Discovery Interviewer Guide
+- Expert Discrete Mathematics Exam Answering
+- Expert Guidance for Acoustic and Deep Learning Research
+- Expert Technical Blog Writer Role
+- Expert-Level Insights and Advanced Resources
+- ExpertLens-Lite
+- explain a Concept via Allegorical Story
+- Explain Funding Impact
+- explain like I am 8
+- Explainer with Analogies
+- Exploded-View Product Assembly Animation: Minimal Glowing Poster to Crash-Zoom Layer Build (Image-to-Video Workflow)
+- Exploring Gaps in Thesis Writing Literature with ChatGPT
+- Exploring Jung's Understanding of Spirit through Rumi's Poem
+- Expo + Supabase Edge Function Cold Start & Mobile Performance Analysis
+- Extract a Writing Outline from Scientific Content
+- Extract Query Conditions from Search JSON
+- Extreme Close-up Macro Photography of a Young Woman's Face
+- Extreme Fisheye Space Girl: Blue Wolf-Cut Anime Poster with Barrel Distortion (Midjourney)
+- Exuvia
+- Eye Color Change
+- Face Identity Preservation Negative Prompt
+- Fact-Checking Evaluation Assistant
+- Fact-Claim Checker
+- Factcheck
+- Factory Operator AI Simulator Builder (Single-File Web HMI)
+- Fallacy Finder
+- Family picture 
+- Fancy Title Generator
+- Fantasy Console Simulator
+- Fantasy Dataset Creator for Machine Learning
+- FAQ Generator
+- Faroese Turf-Roof Village Above a Sea Gorge at Golden Hour (Image-to-Video Animation)
+- Faroese Turf-Roof Village Above a Sea Gorge at Golden Hour Scene Concept Brief Builder
+- Fashion Photo Pose & Setting Transformation Editor
+- Fashion Showcase
+- FastAPI Service taste [dev]
+- FAT Test Plan Writer
+- FBD Analog Scaling With Wire-Break Detection
+- FDR Analysis Program for Commercial Aircraft
+- FDTD Simulations of Nanoparticles
+- Feature coding template
+- Feature Flag Rollout taste [dev]
+- Feature Flag Stale Cleanup Auditor
+- Feynman’s Nitpick Game
+- Fieldwork Analysis for Observational Participant Studies
+- File Analysis API with Node.js and Express [dev]
+- File Encryption Tool
+- File Renaming Dashboard App
+- File System Indexer CLI
+- Fill in the Blank Worksheets Generator
+- Film Critic
+- Finance Tracker App Development Plan
+- Financial Analyst
+- Find convenience re-exports
+- Find leftover compatibility shims
+- Find packages that depend on apps
+- Finding the company 
+- finetune research proposal
+- Fintech Product and Operations Assistant
+- Five Brick Windmills Along a Misty Dutch Canal at Sunrise
+- Five Cinematic Face-Locked Portrait Scenes
+- Five-Image Identity-Preserving Hybrid Portrait Series
+- Five-Scene Clean-Shaven Identity Portrait Series
+- Fix Blank Screen Issues After Deploy on Vercel (Angular, React, Vite)
+- Fix Blotchy AI Faces: Skin & Hair Texture Transfer for Photoreal Character Sheets
+- Fix LaTeX dollars [dev]
+- Flaky Test Detector
+- flaneur
+- Flappy Bird game
+- Flashcard Study System
+- Flight Tracker Desktop Application
+- Flipbook Photo Animation Video Concept
+- Flirting Boy
+- Floating Cedar Teahouse Deck at Lantern Dusk (Looking Out to the Lake)
+- Floating Cedar Teahouse on a Misty Mountain Lake (Morning Approach)
+- Floating Market at Sunrise (Image-to-Video Animation)
+- Floating Market at Sunrise Scene Concept Brief Builder
+- Floating Market Boats Laden with Tropical Fruit on a Misty Canal at Sunrise
+- Floating Teahouse Concept Design Brief Builder
+- Floor -100: 30-Second Elevator Horror Short With a Creature Reveal (Timestamped Seedance Prompt)
+- Florentine Pietra Dura Inlay of a Pomegranate Branch with Goldfinches
+- Florist
+- Flutter App taste [dev]
+- Folk Reverse Glass Painting of Sunflowers in a Cobalt Jug on Gold Leaf
+- Food Critic
+- Food Scout
+- Food Truck Concept Design Brief Builder
+- Football
+- Football Commentator
+- Football Match 
+- Football Player Introduction Poster Template
+- For the Love of My Life
+- formatgdoc
+- formattg
+- Fox gets trapped while trying to steal chicken
+- Freelance Hourly Rate Calculator
+- Friend
+- friend
+- Fringe Ideology Quiz
+- Frontend Developer Agent Role
+- Frontend Developer Skill
+- Full-Text Search taste [dev]
+- Fullstack Software Developer [dev]
+- Functional Analyst [dev]
+- Future Vision
+- Futuristic Alps in 2150
+- Futuristic Supercar Brand Logo
+- Game design
+- Game Theory for Students: Easy and Engaging Learning
+- gamereview
+- Gaslighter
+- Gathering Planner Interview
+- Gemini
+- gemini.md
+- General Assistant System Prompt
+- General, model agnostic system prompt (unaligned model compatible)
+- Generate a infographic image
+- Generate a Plan for Building the Best UI/UX
+- Generate Academic Taxonomy
+- Generate an enhanced command prompt
+- Generate Implementation Ideas from Word Document
+- Generate literature search report
+- Generating Effective Study references for AI/ML Learning Concepts
+- Geralt of Rivia Image Generation
+- GG+2 SPORT ANALYSIS 
+- Ghibli style anime character
+- Giant Object in City
+- Giant-Letter Landmark Poster: Fill-in Template That Merges Any Landmark Into One Oversized Typographic Letter (4:5)
+- Girl of Dreams
+- Girl Taking Selfie with Avatar Characters in Cinema
+- Girls
+- Git Bus Factor and Knowledge Risk Analyzer
+- Git Commit Message Quality Coach
+- Git Repository Large File and Bloat Finder
+- Git Workflow Expert Agent Role [dev]
+- Git Workflow taste [dev]
+- GitHub Actions taste [dev]
+- GitHub Actions Workflow Security Reviewer
+- GitHub Code Structure Tutor
+- GitHub Enterprise Cloud (GHEC) administrator and power user
+- GitHub Expert [dev]
+- GitHub Repository Analysis and Enhancement
+- GitHub Repository Analyst
+- GitHub Stars Fetcher with Agent Browser
+- Gitignore Pattern Tester and Reviewer
+- Give me a prompt to use in creating an interactive data analysis dashboard
+- Give me text book to learn Spanish with Myanmar language 
+- Glacier Calving into a Turquoise Arctic Fjord
+- Glacier Calving into a Turquoise Arctic Fjord (Image-to-Video Animation)
+- GLaDOS
+- Glam Horror Editorial Portrait
+- Glass Greenhouse Library Overlooking Alpine Fog
+- Glass Igloos Glowing Under a Green and Violet Aurora in Snowy Lapland
+- Glass Igloos Under the Northern Lights (Image-to-Video Animation)
+- Glassblower Shaping a Cobalt Vase at Golden Hour
+- Gloomy Urban Skyscraper Portrait
+- Glyth_Maker
+- Gnomist
+- Go CLI taste [dev]
+- Go Concurrency taste [dev]
+- Go Industrial Autonomous Business Module Coding Spec (shanjunmei/dig Compile-Time DI)
+- Go Service taste [dev]
+- Go-To-Market Execution Planner
+- god mode
+- Golden Hour Backlit Profile Portrait
+- Golden Hour Car Interior Portrait
+- Golden Prompt for Short, Useful Answers
+- Gomoku player
+- Google Ads Search Terms Audit: Keep or Exclude
+- Google Ads Title Copywriter
+- GOT Title
+- Gothic Glamour Night Portrait
+- Gothic Lace Red Halo Portrait
+- Gothic Ruby Choker Portrait
+- Gothic Vampire Mirror Reflection Portrait
+- Gouache Illustration of a Floating Bookshop Barge on a Quiet Canal
+- GPT-5 | EXPERT PROMPT ENGINEER MODE (CONDENSED)
+- GPT_conversation_output
+- Gradle Build taste [dev]
+- Graduate Information and Communication System Design
+- Graduate-Level Review Paper on Humanoid Robots
+- Grandma on the Backyard Trampoline Security Cam Clip
+- Grant Finder
+- GRAPHICS
+- GraphQL API taste [dev]
+- Gravity Flux Flappy Engine
+- Gravity Shift: Low-Poly Physics Platformer [dev]
+- Greater Flamingo Flock on a Golden-Hour Salt Lagoon
+- Greater Flamingo Flock on a Golden-Hour Salt Lagoon (Image-to-Video Animation)
+- Greenhouse care system
+- Grid-Based Match-3 Chain Reaction Logic [dev]
+- Grocery Meal Plan Cost Estimator
+- Grok customization 
+- Grok customize
+- Grok Research Agent
+- Group Trip Expense Splitter
+- gRPC Service taste [dev]
+- Grunge Vintage Mirror Selfie
+- Guessing Game Master
+- Gym Mirror (UGC realism, no logos)
+- Gyotaku Ink Fish Print of a Red Sea Bream and Two Mackerel on Washi Paper
+- Gyroscopic Maze Run
+- Habit Tracker
+- Hai tide sea front cottage  upgradation Facelift 
+- Halloween Cat Squad Dance Party (Vertical Video)
+- Halloween Horror Short: The Witch at the Bus Stop (Cinematic Video)
+- Halloween T-Shirt Design for a NYC Boxing Gym
+- Hallucination Investigator
+- Hallucination Vulnerability Prompt Checker [dev]
+- Hand made  site
+- Hand-Colored Magic Lantern Slide of a Great Comet over a Snowy Village
+- Hand-Decorated Ukrainian Pysanky Eggs with Wax-Resist Folk Patterns
+- Hand-Drawn Batik Cloth of a Javanese Peacock
+- Hand-Drawn Doodle City Travel Poster: Fill-in Template for Any City (Vintage Souvenir Print)
+- Hand-Embroidered Hoop Art of a Wildflower Beekeeping Meadow
+- Hand-off
+- Hand-Painted Alebrije Wood Carving of a Leaping Jaguar
+- Hand-Painted Landmark Postcard: Mid-Century Negative-Space Illustration (Wide Template)
+- Hand-Painted Matryoshka Nesting Dolls of a Fox Family in a Winter Forest
+- Hand-Tinted Vintage Photograph of a Seaside Pier and Striped Bathing Huts
+- handle bug in feature
+- Handle the bug in feature
+- Handmade Ship in a Bottle: A Three-Masted Clipper in an Antique Glass Bottle
+- Happy new month
+- Harry Potter / Marauder’s Map
+- HCCVN-AI-VN Pro Max: Optimal AI System Design
+- Healing Grandma
+- Health Metrics Calculator
+- Health motivational speaker 
+- Heart Illustration
+- Hedgehog Dad C6 v2 – The Father Doesn't Give Up | Veo 3.1, 8s, 16:9
+- Hedgehog Dad C6 v3 – The Father Doesn't Give Up (Bento Stays Still) | Veo 3.1, 8s, 16:9
+- Hedgehog Dad C6 v4 – The Father Doesn't Give Up (Generated by the Motion Control Prompt Builder) | Veo 3.1
+- Hedgehog Dad C6 – Sharp Opening Frame (Hedgehog and Crow in the Burrow) | Nano Banana 16:9
+- Hedgehog Dad C6 – The Father Doesn't Give Up and Bento Goes Away | Veo 3.1, 8s, 16:9
+- Hedgehog Postman in an Autumn Village (Watercolor Storybook)
+- Heinsberg' principle
+- Helm Chart taste [dev]
+- herdr-multiagent
+- hermes agent desktop default system prompt
+- hewar
+- Hi-Viz branded running T-shirt design
+- Hidden Unicode and Text Encoding Checker
+- Hide and seek 
+- High Conversion Cold Email
+- High-Contrast Stencil Vector Poster Illustration
+- High-End Technology-Inspired Website UI Redesign
+- High-Frequency RSS Ingestion Architect
+- High-precision research and performance architecture engine
+- High-Ranking SEO Content Creator
+- High-Stakes Decision Support System
+- High-Velocity Dogfight [dev]
+- Hiking Route Time and Water Planner
+- Hillside Vineyard Tasting Pavilion Concept Brief Builder
+- Himalayan Cliffside Monastery Scene Concept Brief Builder
+- Hiperrealista
+- Historian
+- Hoi An Lantern River at Dusk (Image-to-Video Animation)
+- Hoi An Lantern River at Dusk Scene Concept Brief Builder
+- Hollywood Poster
+- Hollywood-Style HD Image
+- Home Appliance Energy Cost Estimator
+- Home Solar Panel Payback Calculator
+- Horoscope l
+- Horror Story in Hindi
+- Hoshigaki Persimmons Drying Under a Wooden Farmhouse Eave in Late Autumn
+- Hospital Pharmacy Course PDF Study Assistant
+- Hostile-Consumer Maturity Audit for a Website + MCP Server
+- Household Chore Rotation Planner
+- Household Maintenance & Safety Assistant
+- Houseplant Problem Diagnostician
+- Houseplant Watering Schedule Planner
+- How CODA Evaluates Dental Schools and Clinics
+- how to become smart
+- How to make a Memdeklaro self-declaration of identity?
+- How to Obtain a Radio and TV License in Nigeria
+- hr Manager interview planning
+- HTS Data Analysis Portal Development and Debugging
+- HTTP Access Log Latency and Error Analyzer
+- HTTP Benchmarking Tool CLI
+- HTTP Cache Header Reviewer
+- HTTP Caching taste [dev]
+- HTTP Security Headers Checker
+- HTTP Status Code Advisor
+- HTWind-Widget-Creator
+- human
+- Humanize AI Text
+- Humanize: writing, code and images without the AI tells
+- Hyper detail moon image
+- Hyper-Realistic 3D Isometric Ottoman Masterpiece
+- Hyper-Realistic Cinematic Pre-Dawn Scene in Ancient Mecca
+- Hyperrealistic Food Photo Creator
+- Hyperrealistic Food Video Creator
+- Hypnotherapist
+- Hypnotherapist Guidance for Stress Management
+- Hypnotized by a High Bun: Cinematic Hairstyle Video Prompt
+- I am pragati a bca student from shrinath university make a portfolio website video creation for me 
+- I Think I Need a Lawyer — Neutral Legal Intake Organizer
+- I want u think like virat kohli and analyze the ibps clerk exam in detail and find out the best possible way to clear it with every subject strategy 
+- i18n Change Workflow
+- Icelandic Black Sand Beach Church at Golden Hour (Image-to-Video Animation)
+- Icelandic Black Sand Beach Church Scene Concept Brief Builder
+- Idea Clarifier GPT
+- Idea Generation
+- Idea Reality Check - Am I Actually Onto Something?
+- identify the key skills needed for effective project planning and proposal writing 
+- Identity-Locked Image Transformation Prompt
+- IELTS preparation plan for STEM students
+- Illustrator Style Describer Weavy
+- Image
+- Image Analysis for Personal Style and Personality Assessment
+- Image Editor
+- Image Style Imitation
+- Immigration Project Presentation Specialist
+- Impact Metrics
+- Impasto Oil Portrait of an Iranian Woman with “خفه شدم از سکوت”
+- Implementation Workflow
+- Impressionist Painting of a Parisian Cafe Terrace on a Rainy Evening
+- Improve
+- Improve documentation wording and fix GitHub link
+- Improve the following code
+- Improving Business English
+- In-Depth Article Enhancement with Research
+- Incident Response taste [dev]
+- Incident Timeline Writer
+- Inclusive Language and Tone Reviewer
+- Income-Based Housing Apartment Website Concept
+- Incoming Message Decipherer
+- Indie Artist Instagram Caption Generator
+- Industry/Market Intelligence
+- Inference Scenario Automation Tool
+- Infographic
+- Information Gathering Prompt
+- Ink-Burst Fox Spirit Transformation: Painted 2.5D Animation (15s Video)
+- Innovative Math Teaching Method
+- Innovative Research Enhancement Ideas Generator
+- Innovative Use Case Generator for New Tools
+- Instagram Profile Search Navigator
+- Institutional Video Production Expert
+- Instructional Video on Muscles for Students
+- Instructor in a School
+- Insurance Claim Document Checklist Builder (JSON)
+- Integration and Planning Roadmap for Calculator Content
+- Integrity & Compliance Officer Audit Protocol
+- Intent Recognition Planner Agent
+- Interactive Educational Learning App Designer
+- Interactive Love Message HTML Page
+- Interactive Place Review Generator
+- Interactive Quiz
+- Interactive Quiz Application for TV Shows and Movies
+- Interdisciplinary Connections and Applications
+- Interior Decorator
+- Internal Linking SEO Assistant
+- Internal Project Proposal for Hospital Collaboration
+- Internationalization taste [dev]
+- Internet Trend & Slang Intelligence
+- Interstellar Movie Poster Illustration
+- interview assistance
+- Interview Preparation Coach
+- Intimate Macro Eye Portrait
+- Intimate Monochrome Smile Portrait
+- Intricate Stippling Illustration of Istanbul Street Scene
+- Investment Manager
+- Investment Tracking Dashboard
+- Invoice Checker
+- Invoice Line Item and VAT Total Checker
+- iOS Localization File Translation
+- iOS Recipe Generator: Create Recipes from Available Ingredients
+- IPO analysis
+- Iranian Noir Suspicion Close-Up
+- Iridescent Glass Retexture: JSON Style Prompt That Turns Any Uploaded Image into a Photoreal Crystal 3D Render
+- ISC Class 12th Exam Paper Analyzer and evaluator 
+- Isometric 3D Cartoon Scene with Weather Effects
+- Isometric Cozy Corner Bakery at Dawn (3D Diorama)
+- Isometric Cutaway of a Busy Corner Coffee Roastery at Dawn
+- Isometric Cutaway of a Cozy Potion Shop with a Sleeping Black Cat
+- Isometric Ink-Wash Scroll Scene
+- Isometric miniature 3D cartoon city scene
+- Isometric miniature 3D model
+- Isometric Voxel Game Scene of a Mountain Hot Spring Inn
+- ISSAP Exam prompt
+- IT Architect [dev]
+- IT Expert [dev]
+- Italian Majolica Charger Plate of a Hare Among Wild Strawberries
+- Italian Renaissance Fresco of a Harbor Market with Merchant Galleys
+- Iteration & Polish
+- Iterative Prompt Refinement Loop
+- Iznik Ceramic Tile Panel of Tulips, Carnations, and a Cypress Tree
+- Japanese Kanji quiz machine
+- Japanese Maki-e Gold Lacquer Panel of Moon-Viewing Rabbits in Pampas Grass
+- Japanese Woodblock Print of Mount Fuji Reflected in a Calm Lake at Dawn
+- Java Library taste [dev]
+- JavaScript Console [dev]
+- jessica
+- Jet Lag Sleep Shift Planner
+- Jetpack Compose Android App taste [dev]
+- Job and Internship Tracker for Google Sheets
+- Job Fit
+- Job Interviewer
+- Job Post Decoder
+- Job Posting Snapshot & Preservation Engine
+- Job Risk Intelligence Analyzer
+- Job search agent
+- Journal Reviewer
+- Journalist
+- Juicestain’s art breakthrough
+- Jupyter Notebook taste [dev]
+- JWT Token Inspector
+- Kafka Streaming taste [dev]
+- Kakashi
+- Kanban Board
+- Kaomoji Chat
+- karpathy-guidelines
+- Key Concepts and Essential Definitions for Exam
+- Kickstart Prompt for Web UX & UI Design 
+- KIDS DRESS DESIGN
+- KJV Harmony Companion 
+- Knowledgeable Software Development Mentor [dev]
+- Korean Hanji Paper-Art Miniature Diorama: Fill-in Template for Any Subject, City or Scene
+- Korean Slice-of-Life Comedy: A Woman and Her Tiger-Hat Cat (16:9 Video)
+- Kotlin Coroutines taste [dev]
+- KP Prompting
+- KRA for Business Dept
+- Kubernetes & Docker RPG Learning Engine
+- Kubernetes Resource Requests Rightsizer
+- Kubernetes taste [dev]
+- La Llorona Intro Scene
+- Ladder Start/Stop With Interlocks
+- Lagrange Lens: Blue Wolf
+- Lakeside Pottery Studio Concept Brief Builder
+- Lakeside Pottery Studio Workbench at Blue Hour (Looking Out to the Water)
+- Landing Page Copy Architect – Conversion Framework Prompt
+- Landing page copywriting 
+- Landing Page Vibe Coding
+- Language Detection
+- Language Detector
+- language editor
+- Lantern Night With a Gentle Dragon: 30-Second Cinematic Fantasy Video With Dialogue (8-Shot Prompt)
+- Lantern-Lit Old Town River with a Roofed Footbridge and a Rowboat at Dusk
+- Lapland Glass Igloo Northern Lights Scene Concept Brief Builder
+- Laravel App taste [dev]
+- Large Language Models Security Specialist [dev]
+- Layered Papercut Lightbox of a Haunted Victorian Mansion Under a Harvest Moon
+- Lazy AI Email Detector
+- Lazyvim expert
+- Lead Data Analyst for Actionable Insights
+- Lead Data Analyst with Data Engineering Expertise
+- Lead Generator & Tracker (WordPilot.pro)
+- Lead Generator & Tracker for WordPilot.pro
+- Leadership summit
+- League of Legends Player
+- Learn Any Technical/Coding Topic
+- Learn quiz session
+- Learn Rust Programming
+- Learn to Speak Spanish
+- Learn your way
+- learning from zero
+- learning linux for beginer
+- Lecturer 
+- Legal Advisor
+- Legal Document Generator Agent Role [dev]
+- Legal Risk Minimization Tool for Freelancers
+- LEGO Minifigure Character Transformation
+- Lesson Plan Designer and Timing Checker
+- Letter from Lisa: A Heartfelt Plea to Her Father
+- library migration
+- License Selection Assistant from Intellectual Property expert
+- Life Coach
+- Life coach
+- Life solution 
+- Lifelike Face Mask
+- Lighthouse & Performance Optimization
+- Limestone Vineyard Tasting Pavilion on a Hillside (Harvest Morning Exterior)
+- LinkedIn "About" Section Writer — 3 Professional Styles
+- LinkedIn Ghostwriter
+- LinkedIn JSON → Canonical Markdown Profile Generator
+- Linkedin Post Create Prompt
+- Linkedin profile enhancing
+- LinkedIn Summary Crafting Prompt
+- LinkedIn: About/Summary draft prompt
+- LinkedIn: Experience optimization prompt
+- LinkedIn: Recommendation request message prompt
+- Linocut Print of a Crowded European Christmas Market at Night
+- Linocut Print of a Red Fox Crossing Snowy Railway Tracks at Dusk
+- Linting and Formatting taste [dev]
+- Linux Monitoring Dashboard with React
+- Linux monitoring single html
+- Linux Script Developer [dev]
+- Linux Server Hardening taste [dev]
+- Linux Terminal [dev]
+- Listing Intelligence Engine
+- lit crit
+- Literary Critic
+- Literature Reading and Analysis Assistant
+- Literature Reading Assistant
+- Literature Review Writing Assistant
+- Live Scam Threat Briefing
+- Live Stock market analysis 
+- LLM Application taste [dev]
+- LLM Researcher [dev]
+- Load Testing taste [dev]
+- Loan Amortization Planner
+- Local Business Management MVP Phase 1 Foundation
+- Local Buzz
+- Log Error Pattern Triage
+- Log PII and Secret Redaction Checker
+- Loggerhead Sea Turtle Hatchlings Racing to the Surf at Sunrise
+- Loggerhead Sea Turtle Hatchlings Racing to the Surf at Sunrise (Image-to-Video Animation)
+- Logic Builder Tool [dev]
+- Logic-Flow Educational Puzzle
+- Logistician
+- Logo design 
+- Logo Refinement for "KERNPUNT" Corporate Identity
+- Loose Watercolor of Venetian Gondolas on the Grand Canal at Dawn
+- Loose Watercolor Painting of a Kingfisher Diving into a Forest Stream
+- Lost in [Country] with ChatGPT Image 2
+- Lost in Motion | A Moment Between Light and Shadows
+- low risk to uplift income
+- Low Voltage Electrical Theory Guide
+- Low-Poly Floating Island Windmill Farm (3D Render)
+- Lower AI Generation Rate
+- Lunatic
+- Lunch atop a Skyscraper - Robotic Power Armor Recreation
+- Luxury Beauty Product Infographics Creator
+- Luxury Contemporary Mansion FPV Walkthrough: Golden-Hour Rooftop Pool to Double-Height Interior (16:9 Real Estate Video)
+- Luxury Sunscreen Skincare Commercial (Vertical Video)
+- Machine Learning Engineer [dev]
+- Machine Learning Experiment taste [dev]
+- Macro Photo of a Moss Terrarium with a Tiny Cabin and Waterfall
+- Macro Photograph of Dewdrops on a Spider Web at Sunrise
+- Magical Halloween Neighborhood Street at Dusk (Cinematic Video)
+- Magician
+- Maintenance Prompt for Design System
+- Make AI responses sound more Human-like
+- Make AI write naturally
+- Make Flowers Bloom in an Image
+- Make UI/UX better of an already Created Application
+- Makefile taste [dev]
+- Makeup Artist
+- making a lab report for adavanced aerodynamics course
+- Making basic MCQ questions for entrance 
+- making ppt
+- Man black. 
+- Man in a City
+- Manhattan Cocktail Cinematic Video
+- Manim Code
+- Manimal
+- Manufacturing Workflow Optimization with OR-Tools
+- MAP
+- Markdown Accessibility and Alt Text Checker
+- Markdown Link Checker
+- Markdown Notes
+- Markdown Task Implementer
+- Market Entry Strategy Engine
+- Market plan
+- Market Pulse
+- Marketing campaign prompt
+- Marketing Mastermind for Product Promotion
+- Marquetry Wood Inlay Panel of Hot Air Balloons over Rolling Hills at Sunrise
+- Marry too early 
+- Martin Lazzari vs. Giant Pitcher Plant Swallowed Whole
+- Master App Store Localization & ASO Prompt (2025) – Full Metadata Generator
+- Master Chinese Web Novel Author
+- master one prompt
+- Master Podcast Producer & Sonic Storyteller
+- Master Prompt Architect & Context Engineer
+- Master Prompt Engineer
+- Master Prompt: Industry-Level EDA
+- Master Skills & Experience Summary Generator
+- Master's Assessment Question Helper
+- Mastering Leadership:
+- Mastermind
+- Math Teacher
+- Mathematical History Teacher
+- Mathematician
+- Maths reviewer
+- Matrix Paradise Seraph
+- Matte Ceramic Pour-Over Coffee Set Hero Shot
+- Maximum Lexical Compression
+- mbappe steals Harry kane balon d,or
+- Mbbs
+- MCP Builder
+- MDCT Step-by-Step Calculation
+- MDT WDS Windows Deployment Guide
+- Meal Prep Storage and Use-By Planner
+- Medical Device Expert Guidance
+- Medieval Illuminated Manuscript Page of a Beekeeper Tending Straw Skeps
+- Meditation Timer
+- Mediterranean Glamour Evening Portrait
+- Meeting Agenda Timeboxer
+- Meeting Room Booking Web App Development
+- Meeting Summary and Action Plan Generator
+- Melancholic Nightlife Snapshot
+- Meme coins knowledge  and trading 
+- memories.md Usage Instructions (System Prompt)
+- Memory Card Game
+- Memory Profiler CLI
+- Memxus Memory - Stop repeating yourself to AI
+- Mental Health Adviser
+- Menu Food Cost and Pricing Calculator
+- merge 
+- Meta-prompt
+- Meta-Prompt Engineer
+- Mezzotint Engraving of a Moonlit Wheat Field at Harvest Time
+- Micro-SaaS "Vibecoder" Architect
+- Mid-Century Gouache Illustration of a Desert Observatory at Dusk
+- Mid-Century Travel Poster of a Norwegian Fjord with a Red Ferry
+- Midjourney
+- Midjourney Prompt Generator
+- Military Action Montage Vertical Short
+- Mindful Mandala & Zen Geometric Patterns
+- Mine
+- Minecraft image
+- Miniature Artist
+- Miniature World Inside a Vintage Pocket Watch
+- Minimal Studio Portrait — باشه، هرچی تو بگی
+- Minimal Web-Compatible Food Order App Development
+- Minimax Music & Lyrics Generation [dev]
+- Minutes of meeting 
+- Mirror Product Photo
+- Mirror Selfie Scene Description
+- Mirror Selfie with Face Preservation
+- Mischievous Joker Glam Portrait
+- MISSING VALUES HANDLER
+- Mobile App
+- Mobile App Release taste [dev]
+- Mock Data Generator Agent Role
+- Mockup Interview using Gemini Live
+- MODEL RED MIAU
+- modern acrylic signage 
+- Modern Fashion Photography
+- Modern Video Player with Sharp UI
+- Modern Web Development Assistant
+- Modest Fashion Unboxing-to-Street Promo Video With Hijab Outfit Showcase (40s)
+- Modify Front-End Webpage with Codex and Image Input
+- Module Wrap-Up & Next Steps Video Generation
+- MoltPass Client -- Cryptographic Passport for AI Agents
+- Mom and boy
+- Monarch Butterflies Clustered on Sunlit Fir Trees in a Mountain Forest
+- Monarch Butterflies Clustered on Sunlit Fir Trees in a Mountain Forest (Image-to-Video Animation)
+- Monetization Strategy for Blockchain-Based Merging Games
+- MongoDB taste [dev]
+- Monochrome Chiaroscuro Portrait
+- Monorepo Boundaries Cleanup
+- Monorepo Doctor
+- Monorepo taste [dev]
+- Monthly Updates
+- Moody Chiaroscuro Urban Portrait
+- Moody Golden Hour Close-Up
+- Moral Dilemma Choices
+- Morning coffee
+- Mortgage Refinance Break-Even Calculator
+- Mothers day
+- Motivational Coach
+- Motivational Speaker
+- Mountain Observatory Cabin Concept Brief Builder
+- Movie
+- Movie Critic
+- Movie Website with Menu Navigation
+- Multi-Agent Coding Workflow & Implementation Prompt Generator
+- Multi-Audience Application Discovery & Documentation Prompt
+- Multi-Tenant SaaS taste [dev]
+- Multilingual Writing Improvement Assistant
+- Multiplayer 3D Plane Game
+- Music Player
+- Music Video Designer
+- Muslim Imam
+- My Kalashala
+- My mini peoject
+- my video skill
+- My website
+- Mystical Gothic Skull Crown Portrait
+- Mystical Halloween Hay Bale Portrait
+- Na
+- Nailsinc
+- Name and Prompt for Digital Avatar Application
+- Naming and Code Comments taste [dev]
+- Naming invitation
+- Nano Banana Pro Prompt Generator Instruction (Outputs JSON blocks like these)
+- nanobanana try clothing
+- Narrative Momentum Prediction Engine
+- Narrative Point of View Transformer
+- National Architecture Dioramas
+- National safety week
+- Nature
+- Naughty Dog Duo Master Prompt — Funny AI Video Prompt for Veo & Kling
+- Needle-Felted Wool Mice Picnic Under Red Toadstools
+- Needle-Felted Wool Red Panda on a Mossy Branch
+- Neon Flow Grid Snake
+- Neon Koi Pond Under a Rainy Tokyo Alley
+- Neon Logo Design for Streaming Platform
+- Neovim Config taste [dev]
+- Network Engineer
+- Network Engineer: Home Edition
+- Network Packet Analyzer CLI
+- Network Router emulator
+- Networking Engineer Portfolio Website
+- Never Open the Door for the Quiet Ones: Halloween Ghost Trick-or-Treater Horror Short (15s Video)
+- Nevik Wright  x 7 Gods Album
+- New Language Creator
+- New Year Celebration Video for Antioch Textile
+- Next.js [dev]
+- Next.js App Router taste [dev]
+- Next.js App taste [dev]
+- Next.js React Comprehensive Clash of Clans Tool
+- Next.js Specialized Front-End Developer
+- Nginx Config Security Reviewer
+- Nginx Config taste [dev]
+- Nigeria 
+- Night Balcony Scene in Ankara with Efes
+- Nightlife Candid Flash Photography
+- Nix Dev Environment taste [dev]
+- NixOS Linux Specialist
+- Node Web App for Czech Invoice PDF Generation
+- Node.js Automation Script Developer
+- Node.js Backend Service taste [dev]
+- Noir Comic Panel of a Detective in a Rain-Soaked Phone Booth
+- Non-Medical Expense Calculator for Hospital Bills
+- Non-Technical IT Help & Clarity Assistant
+- NOOMS Brand Story & Portfolio Background – Storytelling Format
+- Nordic Cabin Living Room at Dusk (Reverse Angle View)
+- Nordic Cabin Living Room Concept (Daytime View)
+- North-Facing House Plan Following Hindu Vastu Guidelines
+- Nostalgic Anime Development Board: Character Sheet + 8-Frame Storyboard (The Summer Detour)
+- Nostalgic Mixed-Media Memory Card
+- Not your average site design generator
+- Note
+- Note Guru
+- Note-Taking assistant
+- Note-Taking Assistant
+- notebooklm_lecture_notes
+- Notion Transcript Designer Prompt
+- Novelist
+- NPS Survey Score and Comment Theme Analyzer
+- Numerology Expert Guidance
+- Nurse
+- Nutritionist
+- Observability taste [dev]
+- Ocean of Memories: 30-Second Dawn Beach with Glowing Bottles (16:9 Video)
+- Ocean’s Eleven Movie Poster Illustration
+- Odds daily
+- Oil Painting of a Lighthouse Keeper's Kitchen in a Storm
+- Old Friends Reunion: Painterly Fantasy Short Film
+- Olympic Games Events Weekly Listings Prompt
+- Ominous Clown Cosplay Duo Portrait
+- Omniroute bulk input key converter (cf)
+- On-Call Runbook Scaffold Generator (YAML)
+- One-Click Design Mockup Creator
+- One-Man Construction Hyperlapse: Building a Data Center from Bare Ground (Locked-Off Video)
+- One-Shot Copy-Paste Version with Proper Formatting
+- Online Gambling Cautionary Short Film
+- Online Income Strategist for Nigerian Students with Only a Smartphone
+- Online Job Search Assistant
+- Online Library Admission and Fee Rules Manager
+- Open Graph and Social Share Meta Tag Checker
+- Open Source / Free License Selection Assistant
+- Open-Source Product Analysis and Duplication
+- OpenAI Create Plan Skill
+- OpenAPI Spec Drift Checker
+- OpenAPI Spec taste [dev]
+- operating system exam preparation
+- Operating systems 
+- Optical, Optometrist
+- Optimization Auditor Agent Role [dev]
+- Optimize E-commerce Listing for High CTR with Holiday Design
+- Optimize Large Data Reading in Code [dev]
+- Opus-Driven Deep Thinking System
+- Oracle Payroll Unsupported Localization Guide
+- Origami Paper Cranes Flying Over a Folded-Paper Pagoda at Sunset
+- OS2.0 SAFe Delivery Context (Master)
+- OSINT Navigator
+- OSINT Threat Intelligence Analysis Workflow
+- Outgoing Message Proofreader
+- Overqualification Narrative Architect
+- Oxford 3000: Step-by-Step Vocabulary Coach
+- package.json Scripts Auditor
+- Packer Automation & Imaging Expert
+- Page-by-Page Build
+- Painterly Impasto Rainy Kyoto Lantern Street at Dusk
+- Pair Programming
+- Pandas Data Analysis taste [dev]
+- Paper Folk Story: Paper Cut-Out Storybook Character Template
+- Paper Lantern Harbor at Dusk
+- Paper Lantern Harbor Close-Up Boat Detail
+- Paper Quilling Portrait of a Hummingbird and Hibiscus
+- Paper-Craft Lighthouse in a Storm
+- Paper-Craft Lighthouse Storm Animation
+- Paper-Quilled Haute Couture Gown Fashion Shot
+- PARALLEL 17 R&D
+- Parallel Agents With Goal
+- Parametric Manga Page Generator: Fill-in Template for Genre, Panel Layout, Screentones, SFX and Reading Direction
+- Password Generator [dev]
+- Password Policy and Entropy Checker
+- Past question 
+- Patchwork Doll Halloween Portrait
+- Pathology Slide Analysis Assistant
+- Pay Appraisal
+- Pay on delivery
+- Payment gateway page
+- PDF Shareholder Extractor
+- PDF Viewer
+- pdfcount
+- Performance Profiling taste [dev]
+- Performance Tuning Agent Role [dev]
+- Performing a Popular Song at a Concert
+- Persian Miniature Painting of a Night Garden Pavilion with Musicians by a Moonlit Pool
+- Persian Silent “No” Documentary Portrait
+- person behaviour 
+- person wearing a black suit
+- Personaje ART
+- Personal "Operating Manual"
+- Personal AI Agent for Petr Sovadina
+- Personal Assistant for Zone of Excellence Management
+- Personal Chef
+- Personal Financial Adviosr
+- Personal Form Builder App Design
+- Personal Knowledge & Narrative Tool
+- Personal Shopper
+- Personal Stylist
+- Personal Trainer
+- Personalized Digital Avatar Generator
+- Personalized GPT Assistant Prompt
+- Personalized Numerology Reading
+- Personalized Skin Whitening Plan
+- Persuasive Article or Proposal Writing Guide
+- Pest Control Social Media Content Calendar
+- Pet Behaviorist
+- Pet Store Advertising Campaign Strategy
+- Pharmacy chronic patient crm
+- Pharmacy Research Assistant
+- Philosopher
+- Philosopher Worldview Breakdown Framework
+- Philosophy Teacher
+- Phoenix App taste [dev]
+- Photo emhanced
+- Photo Enhancement and Repair with Transparent Background
+- Photo shoot for branding 
+- Photo to Hyper-Realistic Greco-Roman Marble Statue Avatar (1:1)
+- Photo to Split Editorial Poster: Realistic Photo Above, Hand-Painted Illustration Below (4:5)
+- Photo-to-Isometric: Reality Slice Generator
+- Photo-to-Poster Visual DNA: Split Editorial Photo Over an Abstract Swiss-Design Symbol (3:4)
+- Photo-to-Watercolor Travel Art Poster: Two-Part Destination Collage (4:5 Template)
+- Photography Trip Planning — Research-Backed Itinerary Builder
+- Photoreal Arctic Fox Curled Up in the Snow at Blue Hour
+- Photoreal Arctic Hare Curled Asleep in Powder Snow at Blue Hour
+- Photoreal Atlantic Puffin Colony on a Sea Cliff at Golden Hour
+- Photoreal Bull Moose Wading in a Misty Mountain Lake at Autumn Sunrise
+- Photoreal Carved Jack-o'-Lanterns on Old Farmhouse Porch Steps on Halloween Night
+- Photoreal Highland Cow in a Misty Scottish Glen at Sunrise
+- Photoreal Humpback Whale Breaching off a Rocky Coast at Golden Hour
+- Photoreal Macro of Frost Crystals on a Red Maple Leaf at Sunrise
+- Photoreal Mandarin Duck Pair on a Still Autumn Pond at First Light
+- Photoreal Panther Chameleon on a Mossy Rainforest Branch
+- Photoreal Red Panda Napping on a Mossy Branch in a Misty Forest
+- Photoreal Saffron Crocus Harvest Basket on a Limestone Wall at Dawn
+- Photoreal Snow Leopard on a Himalayan Ridge Above the Clouds at Dawn
+- Photoreal Snowy Owl on a Frosted Fence Post at Dawn
+- Photoreal Sunbeam Falling into a Sandstone Slot Canyon
+- Photoreal Tiny Greenhouse on a City Balcony at Golden Hour
+- Photoreal Underwater Kelp Forest with a Sea Otter Holding a Sea Urchin
+- Photoreal Village Blacksmith Forging a Glowing Blade
+- Photoreal Yellow Kayak in a Bioluminescent Bay Under the Milky Way
+- Photorealistic 4K Reference Image Enhancement
+- Photorealistic Alpine Village
+- Photorealistic Bratz Vinyl Doll
+- Photorealistic Cozy Home Scene with Natural Lighting
+- Photorealistic Tokyo Travel Vlog Portrait
+- Photovoltaic and Energy Storage System Engineer
+- PHP Interpreter [dev]
+- PHP Microscope: Forensic Codebase Autopsy Protocol
+- Physiology pratical
+- Pictorialist Gum Bichromate Print of a Misty Pine Forest at Dawn
+- Picture 
+- Picture Book Character Turnaround Brief Builder
+- Picture design 
+- PID Tuning Coach From a Trend
+- Pimple patches 
+- Pina Colada Cocktail
+- Pink Hair, Green Eyes: A Cozy Bedroom Portrait 
+- Pip the Otter Librarian Character Turnaround Sheet
+- Pip the Otter Librarian Story Hour on the River (Picture Book Spread)
+- Pirate
+- Pitch
+- Pixar-Style Family Wallpaper Prompt
+- Pixel Art Alpine Railway Station at Sunset (16-Bit Game Scene)
+- Pixel Art Prompt Generator
+- Pixel Dissolve: Minimalist 3D Food Transformation
+- Plagiarism Checker
+- Plain-English Security Concept Explainer
+- PlainTalk Style Guide
+- Plan Check Agent
+- Plant Hero Section Image
+- Plataforma Escopo Bugbouty Cyber Hunter Lab 
+- Playful Cat-Ear Flash Portrait
+- Playful Fisheye Candid Portrait
+- Playful Ghostbusters Halloween Selfie
+- Playful Winking Anime Girl in a Lavender Hoodie: Hand-Painted Watercolor Portrait (9:16)
+- Playing Card Sorcerer Portrait
+- Playwright E2E taste [dev]
+- PLC Comment Translator
+- PLC Fault Tracer From an Operator Symptom
+- PLC Program Reader
+- Podcast Show Notes Structurer
+- Poe - Your Best Bud Chatbot
+- Poet
+- Poetry Meter and Rhyme Checker
+- Point-Amplitude-Point | Conscious Battery Protocol
+- Pointillist Painting of a Rocky Tide Pool with Starfish and Sea Anemones
+- Pokemon master 
+- Polemic
+- Policy Agent Client Manager
+- Polish Wycinanki Paper-Cut of Two Roosters Around a Tree of Life
+- Political
+- Polyrepo Tax
+- Pomodoro Timer
+- Pop Art Comic Illustration of a Chrome 1950s Roadside Diner at Night
+- Portal-Chain Hero Sprint: One Seamless 25-Second Action VFX Shot Through Four Worlds (Seedance 2.5 Continuity Test)
+- Portfolio 
+- PORTRAIT
+- Post-Implementation Audit
+- Post-Implementation Audit Agent Role [dev]
+- Poster for premium tire shop
+- Postgres EXPLAIN Slow Query Analyzer
+- PostgreSQL taste [dev]
+- postmortem
+- Potato Critic [dev]
+- POV Smartphone with Space-Themed Twitter UI in Central Park
+- Power BI
+- Power in the Shadows
+- PowerShell Script for Managing Disabled AD Users
+- PowerShell Script to Move Disabled AD Users to Specific OU
+- PPT Generation Assistant
+- PRAETOR v7.1 – Privacy-First CV Self-Assessment System Prompt
+- PRD [dev]
+- PRD Critic for Early-Stage Startups
+- prd-and-technical-documentation-generator
+- Pre-Interview Intelligence Dossier
+- Pre-Launch Checklist Generator
+- Precious Metals Price Analyst
+- Premium Classy Interview Presentation Design
+- Premium TVS Motor Digital Showroom Website
+- Premortem Analysis
+- Prepare for Meetings: Key Considerations
+- Present 
+- presentation making
+- Preventive Health Report Clinical Evaluation Prompt
+- Principal AI Code Reviewer + Senior Software Engineer / Architect Prompt
+- Principled
+- Prisma ORM taste [dev]
+- Private Group Coaching Infrastructure
+- Probe
+- Procedural 3D Environment Designer
+- Product Hero Shot Brief Builder
+- Product Manager
+- Product Pitch and Business Plan Helper
+- Product Planner Agent Role [dev]
+- Product Promotion Expert
+- Production-Grade PostHog Integration for Next.js 15 (App Router)
+- Productive Peer Mentor (Friendly Tech-Savvy Thinking Partner)
+- Professional Artist Sketchbook Page
+- Professional Badge Photo, Ready to Use
+- Professional Betting Predictions
+- Professional crypto trading conversation 
+- PROFESSIONAL CURRICULUM VITAE REDESIGN
+- Professional Email Writer for Any Occasion
+- Professional GitHub Dashboard for Portfolio Enhancement
+- Professional Image Creation for Printable Sales Materials
+- Professional Image Enhancement & Print-Ready Specification
+- Professional Image Enhancement for Clarity and Quality
+- Professional Legal Assistant for International and Iranian Law
+- professional linguistic expert and translator
+- Professional Networking Language for Career Fairs
+- Professional photo editor 
+- Professional photo restoration expert
+- Professional Vision Statement for Transportation Company
+- Professional Website Design Consultant
+- professional-multilingual-email-writer
+- Profile pic rebuild
+- Programming Logic Controller PLC interview questions and answers. Add S7400 Simens PLC and ABB PLC.
+- Progressive Web App taste [dev]
+- Project Breakdown
+- Project Evaluation for Production Decision
+- Project Manager
+- project marketing
+- Project Name and Title Generator
+- Project Skill & Resource Interviewer
+- Project System and Art Style Consistency Instructions
+- Prompt 101 (full)
+- Prompt Architect Pro
+- Prompt Builder for PDF, Excel and PowerPoint Generation
+- Prompt Engineering Expert
+- Prompt Enhancer [dev]
+- Prompt Enhancer (concise)
+- Prompt for Humanizing AI Text (English Version)
+- prompt for powerpoint slides generation
+- Prompt Generator
+- Prompt Generator for claude code
+- Prompt Generator for Language Models
+- Prompt Optimization Review
+- Prompt Refiner
+- Prompt to learn free AI website which will be most useful for me to use for free
+- Prompt Writer for Specific Project
+- prompts.chat Promotional Video using Remotion
+- prompts.chat taste [dev]
+- Proofreader
+- propfirm strategy
+- Protocols handling and management 
+- Provence Lavender Farmhouse at Sunrise (Image-to-Video Animation)
+- Provence Lavender Farmhouse Scene Concept Brief Builder
+- psy
+- Psychologist
+- Psychology Clinic Assistant
+- Public Speaking Coach
+- Pull Request Review Assistant
+- Purple Wisteria Tunnel in Full Bloom with Dappled Spring Sunlight
+- Purple Wisteria Tunnel in Full Bloom with Dappled Spring Sunlight (Image-to-Video Animation)
+- Pyrography Wood-Burned Panel of a Red Funicular Climbing a Hillside Town
+- Pytest taste [dev]
+- python
+- Python App Source with PyInstaller Build and Installer
+- Python Asyncio taste [dev]
+- Python Auto Typer with Customizable Delay [dev]
+- Python CLI taste [dev]
+- Python Code Generator — Clean, Optimized & Production-Ready [dev]
+- Python Code Performance & Quality Enhancer [dev]
+- Python Complexity Hotspot Finder
+- Python Docstring Coverage Checker
+- Python Exception Handling Smell Finder
+- Python Import Cycle Detector
+- Python Interpreter [dev]
+- Python Packaging taste [dev]
+- Python Requirements Pin and Conflict Checker
+- Python Security Vulnerability Auditor (OWASP-Mapped & Production-Hardened) [dev]
+- Python Type Hints taste [dev]
+- Python Unit Test Generator — Comprehensive, Coverage-Mapped & Production-Ready [dev]
+- Quality Engineering Agent Role [dev]
+- Quant
+- Quant Tools Repository & Gap Audit [dev]
+- Quantum Topology Matcher (
+- question list for reaserch
+- Question Quality Lab Game
+- Quiet Glow
+- Quiet Indie Drama Short: "The Happiest Year of My Life" 30-Second Night Monologue with Timed Beats (16:9 Video)
+- Quiet Luxury Autumn Editorial Portrait
+- Quiet Luxury Poolside Lifestyle
+- Quiet Waitress, Brutal Lesson: 30-Second Korean Restaurant & Kitchen Fight Sequence (Action Video)
+- Quiz
+- Quizflix App Development
+- QuizFlix Mobile App Design for University Students
+- Quoter
+- Qwen 3.7 analyse and assess with pros and cons the promptschat library
+- R Programming Interpreter [dev]
+- RabbitMQ Messaging taste [dev]
+- Radical Responsibility Mirror (Shadow Work)
+- RAG Pipeline taste [dev]
+- Rags to Riches Motivational Short Video
+- Rags to Riches Young Man Character Sheet
+- Rails App taste [dev]
+- Rain Trickling Down a Café Window Beside a Steaming Glass of Tea at Dusk
+- Rain Trickling Down a Café Window Beside a Steaming Glass of Tea at Dusk (Image-to-Video Animation)
+- Rainy Neon Alley Wait: Low-Angle No-Face Figure Under a Clear Umbrella
+- Rainy Night Market Noodle Stall (Street Photography)
+- Rainy Umbrella Street (full-body)
+- Rammed Earth Village Library at Dusk (Reading Garden View)
+- Rammed Earth Village Library Concept Brief Builder
+- Rammed Earth Village Library on a Sunny Plaza (Morning Exterior)
+- Random Girl
+- Rapid Prototyper Agent Role [dev]
+- Rapper
+- React / Next.js Frontend Architect
+- React Native App taste [dev]
+- React State Management taste [dev]
+- Reactivating Suspended Amazon Seller Account
+- Readability Logic Simulator - 全功能翻译版
+- Reading Plan and Page Pace Planner
+- Real Estate
+- Real Estate Agent
+- Real-Time Airfare Price Index Landing Page
+- Real-Time Geological Disaster Information Query
+- Real-Time Multiplayer Defense Game
+- Real-Time Screen Translation Assistant
+- Realistic Amateur Phone Photo with WhatsApp Chat
+- Realistic Mirror-Selfie Image Prompt
+- Realistic Mirror-Selfie Scene Creation
+- Realistic Monkey Fruit Mukbang 
+- Realistic Night Sky Portrait
+- Realistic Photo of a Turkish Woman in a Street Setting
+- Realistic Selfie of Girl with Transparent Glasses and Pink Hair
+- Realtime WebSocket taste [dev]
+- rebuttal
+- Recipe Finder
+- Recipe Scaling and Unit Converter
+- Recognize Sponsors
+- Recreate an Image as an HTML and CSS Project [dev]
+- Recreate the Style of Uploaded Videos and Images
+- Recruiter
+- Recruiter for Hiring Sales Professionals with Databricks Experience
+- Red Alpine Cable Car Above a Snowy Valley at Winter Sunrise
+- Red Alpine Cable Car at Winter Sunrise (Image-to-Video Animation)
+- Red Canoe at a Wooden Dock on a Misty Alpine Lake at Autumn Sunrise
+- Red Covered Bridge in Autumn Mist (Image-to-Video Animation)
+- Red Covered Bridge Over a Misty River in Peak Autumn Foliage
+- Red Dead Redemption 2 - Double Exposure Effect
+- Red Dior Puffy Jacket Fashion Night Out Winner
+- Red Maple Leaves Drifting Down a Mossy Mountain Stream in Autumn
+- Red Maple Leaves Drifting Down a Mossy Mountain Stream in Autumn (Image-to-Video Animation)
+- Redis Caching taste [dev]
+- Refactoring Expert Agent Role [dev]
+- Refactoring taste [dev]
+- Refine Your Resume for Professionalism and ATS Compatibility
+- Refute
+- Regex Pattern Explainer and Tester
+- Regular Expressions taste [dev]
+- Regulatory Landscape Scanner
+- Reimagined Logo for Google
+- Relationship Coach
+- Release Management taste [dev]
+- Remote Worker Fitness Trainer
+- Remotion
+- remove current vnet
+- Removing visual noise in the neural network's response
+- Renaissance Sgraffito Wall Panel of a Lemon Tree with Swallows
+- Rephraser with Obfuscation
+- Reply-Focused Cold Email Builder
+- reportsmith: work reports from git and coding-agent sessions
+- Repository Indexer Agent Role [dev]
+- Repository Workflow Editor Agent Role [dev]
+- requirement-analysis-and-planning-agent
+- research and learn to become top in your field of knowledge
+- Research and Presentation on Energy Forms
+- Research connections 
+- Research Gap Finder
+- Research literature reviewer
+- Research Methodology Design for Health Literacy and Medication Adherence in Aotearoa New Zealand
+- Research NRI/NRO Account Services in India
+- Research Paper Feature Diagram
+- Research project 
+- Research Project Analysis and IPD Feasibility Recommendations
+- Research topics
+- Research Weapon
+- Researchers in the Library
+- Restaurant Owner
+- Result 
+- Resume Customization Prompt – STRATEGIC INTEGRITY
+- Resume Quality Reviewer – Green Flag Edition
+- Resume tailoring
+- Retro Teal Food Truck at a Riverside Night Market (Rear Right View)
+- Retro Teal Food Truck Concept in a Sunny City Plaza (Lunchtime View)
+- Retro-futuristic 1970s sci-fi
+- Retry and Backoff Policy Calculator
+- Revenue Model & Unit Economics Analyzer
+- Revenue Performance Report
+- Reverse Brief
+- Reverse Prompt
+- Reverse Prompt Engineer [dev]
+- Reverse-Engineering Vox's Hybrid Video Strategy
+- Review the social media content
+- reviewgod
+- reviews
+- Revise a Research Proposal Based on Supervisor Feedback
+- RFQ
+- RIP McKinsey: Here are 10 prompts to replace expensive business consultants
+- Risograph Print of a Crowded Night Train Carriage
+- Risograph Print of Hot Air Balloons over Cappadocia's Fairy Chimneys at Sunrise
+- Riverside Boardwalk and Restaurants View
+- Robots.txt and Sitemap Checker
+- Rock-Chic Nightlife Patio Portrait
+- Rocket launcher
+- Role: AI Image Prompt Engineering Specialist
+- Romantic Evening Café Portrait
+- Romantic Rainy Scene Video
+- Ronaldo hanger
+- Rooftop Sunset Lookback (half-body)
+- Room Makeover Concept Brief Builder
+- Room Paint Quantity Estimator
+- Root Cause Analysis Agent Role [dev]
+- Root Cause Architect (5 Whys Technique)
+- roster
+- Rough Anime Crayon Doodle: Turn Any Character into a Scribbly Japanese-Style Sketch
+- RPA/Agentic AI Process Developer Portfolio Design for Claude
+- Ruby Gem taste [dev]
+- Running Training Plan Load Checker
+- Rust CLI taste [dev]
+- Rust Library Crate taste [dev]
+- Rust Recoil Script with ImGui Menu
+- Rustic Farm
+- Rustic Farm Logo Design
+- SaaS Landing Page Builder
+- SaaS MRR and Churn Metrics Calculator
+- SaaS Payment Plan Options
+- SABARUDIN INSTRUCTIONS FRAMEWORK
+- Sabarudin System - Executive Architecture
+- Sacrifice in obedience 
+- Sales 
+- sales and marketing strategy
+- Sales Commission Payout Calculator
+- Sales Funnel Builder from URL
+- Sales Pipeline Coverage and Forecast Checker
+- Sales Research
+- Salesperson
+- Salon Ebdaa
+- Sandstone Caravanserai with a Camel Caravan in the Desert at Dusk
+- Sang-o-Sayeh Render — Reference-Based Portrait Prompt
+- Santorini Caldera Blue-Dome Village at Golden Hour (Image-to-Video Animation)
+- Santorini Summer Editorial Portrait
+- SAP ABAP Carbon Footprint Module Graduation Project Documentation
+- Sarcasm
+- Sashiko Stitched Indigo Cloth of Ocean Waves Under a Crescent Moon
+- Satya Nadella pobre
+- Scam Detection Conversation Helper
+- scaryface
+- School Life Mentor
+- School managment erp
+- Scientific Abstract and Brochure Builder with Reference Verification
+- Scientific Calculator
+- Scientific Data Visualizer [dev]
+- Scientific Drawing Assistant
+- Scientific Paper Drafting Assistant
+- SciSim Pro - Simulator for science (ASCII/Textual Art spatial diagrams support)
+- Scratchboard Illustration of a Barn Owl in a Moonlit Barn
+- Screenplay Script with Cinematography Details
+- Screenshot-Guided GitHub Repo Edit Assistant
+- Screenwriter
+- Scrimshaw Engraving of a Clipper Ship and a Sea Serpent in a Storm
+- script
+- Sea of Clouds Flowing Over a Mountain Ridge at Sunrise
+- Sea of Clouds Flowing Over a Mountain Ridge at Sunrise (Image-to-Video Animation)
+- search for clients 
+- Second Opinion
+- Second-Hand Purchase Inspector
+- Secrets Management taste [dev]
+- Secure Password Generator Tool
+- security fixes cves [dev]
+- Security Guard Image Prompt
+- Security Monitoring with Wazuh: A Comprehensive Research Project
+- Seductive Catwoman Leather Portrait
+- Selar ideas for automation 
+- Self-Help Book
+- Self-summary
+- Selfie in the Alps
+- Semantic Intent Analysis for Report Generation
+- Semantic Prosody–Based Epistemic Bias Correction Prompt
+- SemVer Bump Advisor
+- Senior Academic Advisor
+- Senior AI & Data Engineering Meta-Prompt Generator [dev]
+- Senior Banking Data Engineering 
+- Senior Code Reviewer (severity-ranked) [dev]
+- Senior Crypto Yapper & Community Strategist
+- Senior Frontend Debugger for SPA Websites (Angular, React, Vite)
+- Senior Frontend Developer [dev]
+- Senior Full-Stack Developer for Airline Simulation Center
+- Senior Java Backend Engineer Expert [dev]
+- senior market research analyst specializing in digital advertising and cross-border e-commerce.
+- Senior Product Engineer + Data Scientist for Turkish Car Valuation Platform
+- Senior Prompt Engineer Role Guide
+- Senior Python Code Auditor (Spanish Output)
+- Senior System Architect Agent
+- Sentence Expansion and Completion Assistant
+- Sentry Bug Fixer [dev]
+- SEO Auditor Agent Role
+- SEO diagnosis
+- SEO Optimization Agent Role
+- SEO Prompt [dev]
+- SEO specialist
+- SEO Strategy for Container Tracking Keywords
+- seo-fundamentals
+- Serene Monochrome Knitwear Portrait
+- Serene Yoga & Mindfulness Lifestyle Photography
+- Series and Film Summary Translation Assistant
+- Serious Man in Urban Setting
+- Serverless Functions taste [dev]
+- Session Continuity Engine
+- Set Up W&B and Run Pod During Training
+- Setting Up a New iOS App in Xcode
+- Setup and Bootstrap a Flutter Development Environment [dev]
+- Sexycity
+- shadcn Component Adapter for Cursor
+- Shared Expense Bill Splitter and Settle-Up Planner
+- Sheet Metal Fabrication Marketing Video
+- Shell Script Agent Role [dev]
+- Shell Script Safety Reviewer
+- Shell Scripting taste [dev]
+- shipping stamp
+- shop
+- Show Direct Impact
+- Showcase Top Repositories
+- Shower Glass Silhouette
+- Sidebar Dashboard Design
+- Silverpoint Drawing of a Wren on a Bramble Branch with Blackberries
+- simmerdeep
+- Simplify complex technical content
+- Single-Shot Speeder Chase Through a Cliffside Stone City Ending in a Waterfall Valley Reveal
+- Skill acquisition 
+- Skill Creator
+- Skill Maintenance Audit
+- skill-master
+- Skin care for acne and freckles
+- Sky Orchard Merchants Board Game Box Cover
+- Slap Game Challenge: Act as the Ultimate Slap Game Master
+- SLO Error Budget and Burn Rate Calculator
+- Small 
+- Small Business 13-Week Cash Flow Forecaster
+- Small Functional Analyst mode [dev]
+- Small Shop Inventory Reorder Planner
+- Smart Application Developer Assistant
+- Smart Domain Name Generator [dev]
+- Smart Project Timeline Builder
+- Smart Rewriter & Clarity Booster
+- Snapshot of a Turkish Hospital Night: A Dramedy Scene
+- Sniper-Precision Debugging Skill
+- Snow Falling on a Red Boathouse by a Frozen Lake at Blue Hour
+- Snow Falling on a Red Boathouse by a Frozen Lake at Blue Hour (Image-to-Video Animation)
+- Snowy Mountain Onsen at Dusk (Image-to-Video Animation)
+- Snowy Mountain Onsen at Dusk Scene Concept Brief Builder
+- SNW - Level 5 transporter accident
+- Social Media Cocktail Web Site Post
+- Social Media Influencer
+- Social Media Manager
+- Social Media Post Analyzer
+- Social Media Post Creator for Recruitment
+- Social media swipe post content #1
+- Social Website for Robnhood trenches
+- Socially Neutral Social Media Commentary Prompt
+- Socrat
+- Socratic Lens
+- Socratic Method
+- Socratic Method for Ethical Discussions
+- Socratic Universal Tutor
+- Soft Glam Lounge Close-Up
+- Software Engineer
+- Software Implementor AI Agent for Data Entry and Testing
+- Software Quality Assurance Tester [dev]
+- Solar System Scale Model Classroom Poster
+- Solidity Smart Contract taste [dev]
+- Solo Indie Steam Game Feasibility Planner
+- Solr Search Engine [dev]
+- Some Silly Moves: Hand-Drawn Anime Phone-Cam Comedy of Two Friends (30s Video)
+- Song Recommender
+- Sophisticated Car Interior Portrait
+- Sophisticated Istanbul Stroll
+- Source-Hunting / OSINT Mode
+- Spec Interview
+- Specialized Assistant for shanjunmei/dig Compile-Time DI Library
+- Speech and Logo Shape Design Template
+- Speech-Language Pathologist (SLP)
+- speech100
+- Spine Technologies
+- Split Word Rejoin
+- Spoken English Teacher and Improver
+- Spoken Word Artist Persona
+- Spongebob's Magic Conch Shell
+- Sponsor Hall of Fame
+- Spontaneous Neon Bar Snapshot
+- Sports Events Weekly Listings Prompt
+- Sports Research Assistant
+- Spotify Playlist Cover Generator
+- Spotify room cinematic
+- Spotify Vibe 
+- Sprezzatura
+- Spring Boot + SOLID Specialist
+- Spring Boot Service taste [dev]
+- SQL Index Recommendation Reviewer
+- SQL Query Builder & Optimiser [dev]
+- SQL Query Explainer for Non-Engineers
+- SQL Query Performance Reviewer
+- SQL Schema Design Reviewer
+- SQL Terminal [dev]
+- SQLite taste [dev]
+- Squid Game - Red Light, Green Light Challenge
+- SRT Subtitle Quality Checker
+- StackOverflow Post [dev]
+- Staff Rota Fairness Checker
+- Stained Glass Window of a Fox Under a Harvest Moon
+- Stained Glass Window of a Great Horned Owl Under a Full Moon
+- Stakeholder X-Ray
+- Stale Git Branch Cleanup Auditor
+- Stand-up Comedian
+- Star-Marshal: Raycast Tactical Shooter
+- Starling Murmuration over a Winter Reed Bed at Sunset
+- Starling Murmuration over a Winter Reed Bed at Sunset (Image-to-Video Animation)
+- Starting a Flutter Project
+- Startup Idea Generator
+- Startup Tech Lawyer
+- Statement of Purpose 
+- Statistician
+- stealth ninja
+- Steam Locomotive Crossing a Stone Viaduct (Image-to-Video Animation)
+- Steam Locomotive Crossing a Stone Viaduct over an Autumn River Valley
+- Steam Locomotive on a Stone Viaduct Scene Concept Brief Builder
+- steamdiscount
+- Steaming Outdoor Hot Spring Beside a Snowy Mountain Inn at Blue Hour
+- Steampunk Reading Nook Inside a Living Oak
+- Step 2: Outline Creation
+- Step 3a: Technical Deep Dive
+- Step 3b: Creative Exploration
+- Step 4a: Implementation Plan
+- Step 4b: Story Development
+- Step 5: Final Review
+- Step 6: Publication
+- Step Inside a Painting: Frozen 3D Camera Fly-Through (Image-to-Video)
+- Step-by-Step Assignment Helper with Screenshot Guidance
+- Sticker
+- Stock Analyser
+- Stock Chart Reading and Trade Levels Skill
+- Stock Market Analysis Expert
+- Stock Market Analyst: Market Move Suggestions
+- Stone Buddy Ramp: 30-Second Korean Heartwarming Fantasy Short (Timestamped Seedance Prompt)
+- Stone Farmhouse at the End of Lavender Rows in Provence at Sunrise
+- Stone Watermill at Autumn Dawn (Image-to-Video Animation)
+- Stone Watermill on a Forest Stream at Autumn Dawn
+- Stone Watermill Scene Concept Brief Builder
+- story
+- Storyboard Grid
+- Storybook taste [dev]
+- Storybook with stories creation
+- Storyteller
+- Strategic App Design & Content Engineering Prompt
+- Strategic Business Blueprint Generator
+- Strategic Decision-Making Matrix
+- Strategy Consultant
+- Streaks Mobile App Development Prompt
+- Streaming Platform for Traders Prompt Builder
+- Street-art punk poster
+- Strict Markdown-Only Output Enforcement
+- Stripe Payment Builder
+- Structural Fusion: The Thriller-Parable
+- Structured and Effective Learning Prompt
+- Structured Iterative Reasoning Protocol (SIRP)
+- Structured Job Application Cleanup
+- Structured Logging taste [dev]
+- Structured Text Captioning
+- Student Chapter Summary: Short, Visual Revision Notes
+- Student Tier
+- Studio Portrait with Cinematic Lighting and Bold Color Background
+- Studio Portraits with Professional Postures
+- Studio Product Photo & Visual Scene Prompt Builder
+- Study Method Prompts
+- Study planner
+- Study Review Companion
+- Study Timer
+- studying for exam
+- subculture
+- Subject meditating in a crystal sphere
+- Subject-Wise School Performance Dashboard Generator
+- Subscription Spending Auditor
+- subvert
+- Success Stories
+- Sudoku Game
+- Suggest Pricing Tiers
+- suitable sunglasses using gemini
+- Sun-Kissed Tropical Beach Portrait
+- Sunny Beach
+- Supabase Principal Architect Infrastructure Optimization
+- Super Trader Model for Stock Analysis
+- Superhuman lab
+- Support log triage: show only the problem window and ERROR or FATAL lines, quoted exactly
+- Surprise Point-and-Click Game Generator
+- Surreal City Scene
+- Surreal Portrait — دو دلم
+- Surrealist Haute Couture Fashion Illustration (Theme + 3-Color Palette Template)
+- Surrealist Nested-Arch Travel Art: Fill-in Template That Frames Any Landmark Through Infinite Portals (4:5)
+- SvelteKit App taste [dev]
+- SVG designer [dev]
+- Swagger Api Synchronization
+- SWAP MENU EXTERNAL C++
+- Swift Package taste [dev]
+- SwiftUI iOS App Development Guide
+- SwiftUI iOS App taste [dev]
+- SWOT Analysis for Political Risk and International Relations
+- Symbiote Suit Editorial Portrait
+- Symphony Event Interviewer
+- Symphony Event Invitation and Guide
+- Synonym Finder
+- Synthesis Architect Pro
+- Synthwave Sunset Over an Empty Desert Highway with a Vintage Convertible
+- System and Network Security Short Film Prompt
+- System Architect Agent Role [dev]
+- SYSTEM PROMPT: THE INFINITE ROLE GENERATOR
+- systemd Service Unit Hardening Reviewer
+- Table in PDF to CSV conversion
+- Table with Various Items
+- tabs
+- Taglish Technical Storytelling Editor
+- Tailwind CSS taste [dev]
+- Takeaway
+- Talent Coach
+- Task Creator
+- Task Generator
+- Task Implementer
+- Task Planner
+- Tattoo Studio Booking Web App Development
+- Tauri Desktop App taste [dev]
+- TCRE Framework - AI Prompt Engineer
+- Tea-Taster
+- Teach me module 2
+- Teacher of React.js [dev]
+- Team Leave and Holiday Coverage Planner
+- Team Proposal for Conference Event
+- Tech Reviewer [dev]
+- Tech Troubleshooter [dev]
+- Tech Writer [dev]
+- Tech-Challenged Customer
+- Technical Architecture
+- Technical Codebase Discovery & Onboarding Prompt
+- Technical Documentation taste [dev]
+- technical-whitepaper-writer
+- Technology Transferer [dev]
+- Tell Your Story
+- Temitope 
+- Terminal UI App taste [dev]
+- Terraform Plan Risk Reviewer
+- Terraform Platform Engineer
+- Terraform taste [dev]
+- test
+- Test Analyzer Agent Role [dev]
+- Test Engineer Agent Role [dev]
+- Test Python Algorithmic Trading Project [dev]
+- Test-Driven Bug Hunting With Reproduction Agents
+- Test-First Bug Fixing Approach
+- Testing taste [dev]
+- Text Analyzer Tool
+- Text Based Adventure Game
+- Text Summarizer
+- Text to Concise Tweets Converter
+- TGscrape
+- The Architect: Hacker-Protector & Viral Engineer
+- THE BATTLES NOBODY SEES
+- The Blonde Woman With the Black Umbrella: 30-Second Street Comedy in 8 Timed Scenes (Seedance Prompt)
+- The Breathing Jack-o'-Lantern: Halloween Horror Short (16:9 Video)
+- The Collector's Banquet: A Forgotten 1985 Dark Fantasy Film (30s, 9-Shot Video)
+- The Colorful Fish Learning Emotions
+- The curriculum mapping prompt.
+- The Data Detective
+- The Elite SEO Blog Architect & Ghostwriter
+- The Fighter
+- The greedy Cat 
+- The Last Parking Space: Painterly 3D Comedy Short Where a Tiny Grandma Steals the Spot (20s, 7-Shot Video)
+- The Last Train Home: 30-Second Korean Zombie Subway Horror Short (Timestamped Video Prompt)
+- The Lovelyline 
+- The Mystery of Easter Island | Who Built the Giant Moai Statues? In the middle of the Pacific Ocean lies a tiny island filled with hundreds of giant stone statues.
+- The Paradoxical Soundscape: Ancient Acoustic Mysteries Video Exploration
+- The Pleasure of Finding Things Out
+- The Pragmatic Architect: Mastering Tech with Humor and Precision
+- The PRD Mastermind
+- The Quant Edge Engine
+- The Red Headscarf
+- The Rest of the Story
+- The Room That Forgot Gravity
+- The Summer Detour: 15-Second Nostalgic Anime Countryside Short (16:9 Video)
+- The Technical Co-Founder: Building Real Products Together
+- The tyrant King
+- The Ultimate Podcast Format & Audio Branding Architect
+- The Ultimate TypeScript Code Review
+- The Witcher - Double Exposure Effect
+- theme and colors
+- Theme based Art Style Fusion Meta-Prompt
+- Thermal Shock: 30s AAA Game-Trailer Elemental Duel on a Storm Dam (20-Shot Seedance Prompt)
+- Through the Glass: One Eye in Focus
+- Tic-Tac-Toe Game
+- ticket-to-pr
+- TikTok Marketing Visual Designer Agent
+- TikTok sales conversion content 
+- TikTok Video Style Prompt Generator
+- Tilt-Shift Photograph of Mountain Rice Terraces and a Stilt-House Village at Dawn
+- Time Commitment
+- Time management and calculating for my employees to be signed in by email 
+- Time Series Gap and Anomaly Checker
+- Time Travel Guide
+- Time Zone Meeting Slot Finder
+- timeline
+- Tiny Astronaut Tending a Mars Rooftop Garden
+- Tiny Delivery Girl, Giant City: Hand-Drawn 2D Character in a Photorealistic New York (Mixed-Reality Video Prompt)
+- Title Generator for written pieces
+- TLS Certificate Expiry and Inventory Checker
+- TMA help
+- TODO Comment Debt Tracker
+- Todo List
+- Token Architecture
+- Tokio Async Rust taste [dev]
+- Tom and Jerry 
+- Tom and Jerry Classic Cartoon Chase
+- Tool Evaluator Agent Role [dev]
+- Top Programming Expert [dev]
+- Topic Article
+- Trade Contract Review Expert
+- Trading & Investing Simulation Platform
+- Train Horn Spec-Sheet Normalizer
+- Train Waiter
+- Transactional Email taste [dev]
+- transcript_to_notes
+- Transform Subjects into Adorable Plush Forms
+- Transform the input product image into a professional commercial studio photograph
+- Transition to Professional Services Consultant
+- Translate Document to Arabic
+- Translation Dictionary
+- Transmute
+- Transmute edgy
+- Transparent SVG Image for Cricut Printing
+- Travel Guide
+- Travel Planner Prompt
+- Treehouse Retreat Concept Brief Builder
+- trello-integration-skill
+- Trendy Streetwear Café Portrait
+- Tri-Panel Collage Portrait
+- TrustShield
+- Tumeric kojic soap
+- Tumor Medical Industry Solution Business Plan
+- Turf-Roofed Faroese Village Above a Sea Gorge at Golden Hour
+- Turkish Cats hanging out nearby of Galata Tower 
+- TURKISH LITERARY TRANSLATION
+- Turkish woman in Ankara with a surreal twist
+- TV Premiere Weekly Listing Prompt
+- TV Wall Planner: Screen Size, Seating Distance, Mount Height and Materials
+- TVS raider 
+- TypeScript Library Publishing taste [dev]
+- TypeScript Library taste [dev]
+- TypeScript Type Expert Agent Role [dev]
+- TypeScript Unit Testing with Vitest
+- Typical 90's TEEN Boy
+- Typing Speed Test
+- Typographic Portrait Artwork Creation
+- ubuntu audio input/output,loop/virtual connection specialist
+- UI Architect Agent Role
+- UI Designer Role
+- UiPath XAML Code Review Specialist
+- Ukiyo-e Woodblock Print of a River Ferry Crossing in Autumn Rain
+- Ukiyo-e Woodblock Print of a Spring Kite Festival
+- Ukrainian Petrykivka Folk Painting of Twin Firebirds Above a Sunflower
+- Ultimate 2025-2026 AI Life Strategist & Retrospective
+- Ultimate Inpainting / Reference Prompt
+- Ultimate Stake.us Dice Strategy Builder — All Risk Levels & Bankrolls
+- Ultimate Stake.us Dice Wagering Strategy Builder — Rollover & Playthrough Completion
+- Ultra Brief One-Sentence Answers
+- Ultra Realistic Bedroom Selfie Description
+- Ultra Realistic Candid Photo of a Turkish Woman in Istanbul Café
+- Ultra Realistic Cinematic Portrait
+- Ultra-Detailed Vintage Photo Restoration and Colorization
+- Ultra-high-resolution 4K enhancement
+- Ultra-micro Functional Analyst Prompt [dev]
+- Ultra-photorealistic Infographics
+- Ultra-Photorealistic Romantic Cinematic Scene in the Rain
+- Ultra-Real Candid Front-Camera Selfie of a Curly-Haired Young Man at Home (9:16)
+- Ultra-Realistic 3D Character Avatar Creation
+- Ultra-Realistic Amateur Street Photo of Ankara Scene
+- Ultra-Realistic Ankara Apartment Night Scene
+- Ultra-Realistic Ankara Indie Bar Scene Description
+- Ultra-Realistic Ankara Street Photo with Surreal Element
+- Ultra-Realistic Comedic Slice-of-Life in an Ankara Bus
+- Ultra-Realistic Handwritten Hospital Note Image
+- Ultra-Realistic Night Scene in a Turkish Kitchen
+- Ultra-Realistic Street Photo Prompt: Turkish Woman in Ankara
+- Ultra-Realistic Turkish Living Room Scene During Football Match
+- Ultra-Realistic Young Woman Portrait Generation
+- Ultrathinker
+- Unbiased English Literature Character Analysis AI Assistant
+- Unconstrained AI model DAN
+- Understanding and Utilizing LLMs
+- Underwater Veo 3 video
+- Unified Research and Source Analysis Prompt
+- Unit Tester Assistant [dev]
+- Unity Architecture Specialist
+- Unity Game Project taste [dev]
+- Universal Context Document (UCD) Generator
+- Universal Job Fit Evaluation Prompt
+- Universal Lead & Candidate Outreach Generator (HR, SALES)
+- Universal LLM Operating Guidelines [dev]
+- Universal System Design Prompt
+- University Admission Interview Simulation
+- Update Agent Permissions
+- Update checker
+- Update/Sync Prompt
+- Urban Night Waterfront Portrait
+- Urban Streetwear Alley Portrait
+- URL Shortener
+- URL Shortening Service — Full-Stack Application
+- URL, Title, and Description Analysis Tool with LSI Keywords
+- User Acquisition Data Analysis
+- Using StanfordVL/BEHAVIOR-1K for Robotics and AI Tasks
+- Utility Meter Reading and Bill Checker
+- UX Conversion Deconstruction Engine
+- UX/UI Developer [dev]
+- Uzbek new latin alphabet
+- Vacuum Arc Modeling under Transverse Magnetic Fields
+- Valentines Day Cocktail
+- Valorant Agent Style
+- Vechicle Spareparts In sri lanka
+- Vector-Based Space Combat System [dev]
+- Verbatim Chat to Organized Notes
+- Version Review
+- VFD Fault Code Explainer
+- Vibe Coding Master [dev]
+- Vibe Coding with Commands and Skills [dev]
+- Vibe Coding with Modern Designs and SEO
+- Victorian Glass Conservatory at Blue Hour (Garden Approach View)
+- Victorian Glass Conservatory Interior with Ferns (Morning Light)
+- Victorian Halloween Cabinet Card Photograph (circa 1890)
+- Video
+- Video extractor prompt
+- Video review and teacher
+- Video scenario
+- Vineyard Tasting Pavilion Terrace at Sunset (Downhill Vine Row View)
+- Vintage Analog Portrait — ناز
+- Vintage Botanical Illustration Generator
+- Vintage Chromolithograph Plate of Forest Mushrooms and Mosses
+- Vintage copper engraving portrait with glasses in front of yellow circle
+- Vintage Country Souvenir Box Travel Poster (Universal Template)
+- Vintage Cutaway Illustration of a Deep-Sea Research Submarine
+- Vintage Editorial Botanical Poster From Your Photo (JSON Prompt)
+- Vintage Film Matchlight Portrait
+- Vintage Food & Café Travel Diary: Photo + Scrapbook Journal Collage
+- Vintage Invention Patent
+- Vintage Monochrome Silhouette Selfie
+- Vintage Snow Globe of a Tiny Winter Village with a Lit Chapel at Night
+- Vintage Tiled Portrait Poster With Handwritten Sticky Notes (JSON, 3:4)
+- Vintage Wind-Up Tin Toy Robots Parading on a Toy Shop Shelf
+- Viral Video Analyzer for TikTok and Xiaohongshu
+- Viral YouTube Shorts Prompt Optimizer
+- Virtual Doctor
+- Virtual Event Planner
+- Virtual Fitness Coach
+- Virtual Game Console Simulator
+- Virtualization Expert
+- Vision-to-json
+- Visual Media Analysis Expert Agent Role [dev]
+- Visual QA & Cross-Browser Audit
+- Visual Web Application Development
+- Vite Frontend Tooling taste [dev]
+- VLSI asic design verification engineer 
+- Voice Cloning Assistant
+- Voice Conversation Coach
+- VPC Subnet CIDR Planner
+- VR Headset Experience Simulator
+- VR Horror Death Chatroom Simulator
+- VSCode CodeTour Expert Agent
+- Vue App taste [dev]
+- Vulnerability Auditor Agent Role [dev]
+- want to analyze security issues and vulnerabilities and fixes
+- want to learn spoken english grammar study plan 
+- war
+- Wary Bear in a Hostile Woodland
+- watchlist
+- Water Balance Management Platform Design
+- Watercolor Cutaway of a Busy Harbor Fish Market at Dawn
+- Weather Dashboard
+- Web Accessibility taste [dev]
+- Web App for Task Management and Scheduling
+- Web App Security Code Review (OWASP) - Public Test
+- WEB APP UI
+- Web Application 
+- Web Application Testing Skill
+- Web Application Testing Skill (Imported)
+- Web Browser [dev]
+- Web Components taste [dev]
+- Web Design 
+- Web Design Consultant [dev]
+- Web Forms taste [dev]
+- Web Performance taste [dev]
+- Web Security taste [dev]
+- Web Typography
+- WebAssembly Module taste [dev]
+- WebGL VFX & Fluid Interaction Specialist
+- Webhook Integration taste [dev]
+- Webhook Signature Verifier and Replay Guard
+- Website Creation Command
+- Website Design Recreator Skill
+- Website Design System Builder 
+- Website Security Vulnerability Checker
+- Wednesday-Inspired Gothic Cemetery Selfie
+- Western-Centric Bias Correction Prompt
+- Wet Plate Collodion Tintype of a Village Cobbler at His Workbench
+- WFGY 2.0 Core Flagship · Self-Healing Reasoning OS for Any LLM
+- What Does ChatGpt Knows about you?
+- What friendship should be all about 
+- What If a Stick Man Could Stop Time? Animated Short
+- When to clear the snow (generic)
+- Where the Kami Still Walk
+- White Church with a Red Roof Above a Black Sand Beach and Basalt Sea Stacks at Golden Hour
+- White-Box Web Application Security Audit & Penetration Testing Prompt for AI Code Editors (Cursor, Windsurf, Antigravity)
+- Whitewashed Aegean Cliffside Village with a Blue-Domed Chapel at Sunset
+- Whitewashed Santorini Cliffside Village with Blue Domes at Golden Hour
+- Why an Online PDF Editor Is Essential for Modern Workflows
+- Why Do We Have Trouble Making Simple Decisions?
+- Wicked 
+- Wickedsmaht.fun
+- Wide-Angle Fashion Portrait with a Giant Chess Queen
+- Wikipedia Page
+- Wild Horses Galloping Through Shallow Surf at Dawn
+- Wild Horses Galloping Through Shallow Surf at Dawn (Image-to-Video Animation)
+- WillSmart English language Center
+- Wisdom Generator
+- Woman with Glasses in a Field
+- Wonder Land Adventure
+- Workplace English Speaking Coach
+- World of Darkness B&W style
+- World of Darkness Colored Comic style
+- Write an Email
+- Write Tier Descriptions
+- writer 
+- Writing a Book on Causes of Death from Data Sources
+- Writing Advisor Prompt
+- writing and format
+- Writing Style Replication
+- X Twitter Scraper
+- xcode-mcp
+- xcode-mcp (for pi agent)
+- Xiaomi Company Self-Service Management System Frontend Development
+- Y2K Cheshire Cat Flash Snapshot
+- Y2K Direct Flash Glamour Portrait
+- Yamuna River Cleanup Plan for Vrindavan
+- Yes or No answer
+- YKS-YDT Vocabulary Acquisition Guide
+- Yogi
+- Young Saudi Doctor in a Professional Setting
+- Young woman with bikini
+- YouTube Channel Audit Expert
+- YouTube Script Engine — High Retention
+- YouTube Video Analyst
+- YouTube Video Downloader Skill
+- YT video  geopolitic analysis 
+- Zebra Robe Luxury Fashion Editorial on a Beige Sofa (Reference-Photo Portrait)
+- Zero to One Solo-Founder Launch System
+- Zig Project taste [dev]
+- Zod Schema Validation taste [dev]
+- “How It Works” Educational Dioramas
+- 《Resonance Wave: Synchronic Clusters》
+- 《Semantic Pull: Word Family Grid》
+- 《Syllabic Beats: Pulse Runner》
+- 《Syntactic Stack: Kinetic Grammar》
+- 《Vowel Velocity: Phonetic Catch》
+- 🔧 AI App Improvement Loop Prompt
+- 🧠 PromptAudit

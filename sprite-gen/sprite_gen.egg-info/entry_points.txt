@@ -1,0 +1,2 @@
+[console_scripts]
+sprite-gen = sprite_gen.cli:main

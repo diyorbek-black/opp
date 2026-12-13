@@ -1,0 +1,11 @@
+pillow<14,>=13.0.0
+numpy<3,>=2.2.6
+
+[dev]
+pytest>=8.0
+setuptools>=77
+pytest-timeout>=2.3
+pytest-xdist>=3.8
+
+[torch]
+torch<3,>=2.13.0

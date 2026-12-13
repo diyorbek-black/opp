@@ -1,0 +1,56 @@
+{
+  "mcp": {
+    "servers": {
+      "filesystem": {
+        "type": "local",
+        "command": [
+          "C:\\Program Files\\nodejs\\node.exe",
+          "C:\\Users\\user\\AppData\\Roaming\\npm\\node_modules\\@modelcontextprotocol\\server-filesystem\\dist\\index.js",
+          "C:\\Users\\user\\Documents",
+          "C:\\Users\\user\\Documents\\Default Project"
+        ],
+        "enabled": true
+      },
+      "memory": {
+        "type": "local",
+        "command": [
+          "C:\\Program Files\\nodejs\\node.exe",
+          "C:\\Users\\user\\AppData\\Roaming\\npm\\node_modules\\@modelcontextprotocol\\server-memory\\dist\\index.js"
+        ],
+        "enabled": true
+      },
+      "sequential-thinking": {
+        "type": "local",
+        "command": [
+          "C:\\Program Files\\nodejs\\node.exe",
+          "C:\\Users\\user\\AppData\\Roaming\\npm\\node_modules\\@modelcontextprotocol\\server-sequential-thinking\\dist\\index.js"
+        ],
+        "enabled": true
+      },
+      "git": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\user\\AppData\\Local\\Microsoft\\WinGet\\Links\\uvx.exe",
+          "mcp-server-git"
+        ],
+        "enabled": true
+      },
+      "fetch": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\user\\AppData\\Local\\Microsoft\\WinGet\\Links\\uvx.exe",
+          "mcp-server-fetch"
+        ],
+        "enabled": true
+      },
+      "time": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\user\\AppData\\Local\\Microsoft\\WinGet\\Links\\uvx.exe",
+          "mcp-server-time"
+        ],
+        "enabled": true
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\user\\.local\\bin\\browse.exe",
+          "mcp"
+        ],
+        "cwd": "C:\\Users\\user",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      },
+      "zapier": {
+        "type": "remote",
+        "url": "https://mcp.zapier.com/api/v1/connect",
+        "enabled": true
+      },
+      "godot": {
+        "type": "local",
+        "command": [
+          "C:\\Program Files\\nodejs\\npx.cmd",
+          "-y",
+          "@coding-solo/godot-mcp"
+        ],
+        "environment": {
+          "GODOT_PATH": "C:\\Users\\user\\Tools\\Godot\\godot.exe"
+        }
+      },
+      "filesystem": {
+        "type": "local",
+        "command": [
+          "C:\\Program Files\\nodejs\\node.exe",
+          "C:\\Users\\user\\AppData\\Roaming\\npm\\node_modules\\@modelcontextprotocol\\server-filesystem\\dist\\index.js",
+          "C:\\Users\\user\\Documents",
+          "C:\\Users\\user\\Documents\\Default Project"
+        ],
+        "enabled": true
+      },
+      "memory": {
+        "type": "local",
+        "command": [
+          "C:\\Program Files\\nodejs\\node.exe",
+          "C:\\Users\\user\\AppData\\Roaming\\npm\\node_modules\\@modelcontextprotocol\\server-memory\\dist\\index.js"
+        ],
+        "enabled": true
+      },
+      "sequential-thinking": {
+        "type": "local",
+        "command": [
+          "C:\\Program Files\\nodejs\\node.exe",
+          "C:\\Users\\user\\AppData\\Roaming\\npm\\node_modules\\@modelcontextprotocol\\server-sequential-thinking\\dist\\index.js"
+        ],
+        "enabled": true
+      },
+      "git": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\user\\AppData\\Local\\Microsoft\\WinGet\\Links\\uvx.exe",
+          "mcp-server-git"
+        ],
+        "enabled": true
+      },
+      "fetch": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\user\\AppData\\Local\\Microsoft\\WinGet\\Links\\uvx.exe",
+          "mcp-server-fetch"
+        ],
+        "enabled": true
+      },
+      "time": {
+        "type": "local",
+        "command": [
+          "C:\\Users\\user\\AppData\\Local\\Microsoft\\WinGet\\Links\\uvx.exe",
+          "mcp-server-time"
+        ],
+        "enabled": true
+      },
+      "shadcn": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "shadcn@latest",
+          "mcp"
+        ],
+        "enabled": true
+      }
+    }
+  },
+  "skills": [
+    "C:\\Users\\user\\Desktop\\skills"
+  ],
+  "$schema": "https://opencode.ai/config.json"
+}
